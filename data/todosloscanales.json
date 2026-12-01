@@ -1,0 +1,77 @@
+[
+  {
+    "name": "AME TV",
+    "logo": "https://i.postimg.cc/c6qG7njF/AME-TV.png",
+    "url": "https://ss2.tvrdomi.com:1936/ame47/ame47/playlist.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "ametv.do@SD",
+    "country": "DO",
+    "language": "es"
+  },
+  {
+    "name": "Digital 15 (1080p)",
+    "logo": "https://i.imgur.com/v3mkmZa.png",
+    "url": "https://live2.telemicro.com.do/live/digital15cast_1080p/playlist.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "digital15.do@SD",
+    "country": "DO",
+    "language": "es",
+    "headers": {
+      "Referer": "https://telemicro.com.do/players/15tv/index_pc.php",
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:152.0) Gecko/20100101 Firefox/152.0"
+    }
+  },
+  {
+    "name": "Telemicro (480p)",
+    "logo": "https://i.imgur.com/WhgySAk.png",
+    "url": "https://live2.telemicro.com.do/live/55/playlist.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "telemicro.do@SD",
+    "country": "DO",
+    "language": "es",
+    "headers": {
+      "Referer": "https://telemicro.com.do/players/5tv/index_pc.php",
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:152.0) Gecko/20100101 Firefox/152.0"
+    }
+  },
+  {
+    "name": "Telecentro (1080p)",
+    "logo": "https://i.imgur.com/F17zNXh.png",
+    "url": "https://live2.telemicro.com.do/live/telecentrocast_1080p/playlist.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "telecentro.do@SD",
+    "country": "DO",
+    "language": "es",
+    "headers": {
+      "Referer": "https://telemicro.com.do/players/13tv/index_pc.php",
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv.152.0) Gecko/20100101 Firefox/152.0"
+    }
+  },
+  {
+    "name": "ALCARRIZOS TV",
+    "logo": "https://i.postimg.cc/D07ykYGk/ALCARRIZOS-TV.jpg",
+    "url": "https://5790d294af2dc.streamlock.net/alcarrizostv/alcarrizostv/playlist.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "alcarrizostv.do@SD",
+    "country": "DO",
+    "language": "es"
+  },
+  {
+    "name": "MULTIVISION R.D",
+    "logo": "https://i.postimg.cc/PqVWW90f/MULTIVISION.jpg",
+    "url": "https://lbgo.bozztv.com/ssh101/ssh101/canalmulti24/chunks.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "multivisionrd.do@SD",
+    "country": "DO",
+    "language": "es"
+  },
+  {
+    "name": "CONSTANZA TV",
+    "logo": "https://i.postimg.cc/vHy5rVJ4/CONTANZA-TV.jpg",
+    "url": "https://lbgo.bozztv.com/ssh101/ssh101/ctv8hd/playlist.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "constanzatv.do@SD",
+    "country": "DO",
+    "language": "es"
+  }
+]
