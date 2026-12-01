@@ -3,7 +3,7 @@
 """
 agregar_canales.py
 ------------------
-Descarga listas M3U remotas, valida cada canal y agrega a tvdominicana.json
+Descarga listas M3U remotas, valida cada canal y agrega a data/todosloscanales.json
 solo los canales online que aún no existan.
 """
 
@@ -29,7 +29,7 @@ from canales_common import (
     probar_enlace,
 )
 
-JSON_PATH = Path("tvdominicana.json")
+JSON_PATH = Path("data/todosloscanales.json")
 
 # --- CONFIGURACIÓN DE LISTAS REMOTAS ---
 URLS_SIN_FILTRO = [
