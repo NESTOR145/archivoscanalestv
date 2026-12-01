@@ -23,7 +23,7 @@ Estrategia de fusión:
 - Se guardan solo programas desde 2h atrás hasta 48h adelante.
 
 Matching de canales:
-- Los `tvg-id` del JSON (tvdominicana.json) suelen tener formatos como
+- Los `tvg-id` del JSON (data/todosloscanales.json) suelen tener formatos como
   "telemicro.do@SD", "rtvd", "colorvision9.do", mientras que las fuentes
   usan formatos como "Telemicro.dr" o "Canal.5.(Telemicro).do".
 - Este script aplica un mapeo directo para los IDs conocidos y un matching
@@ -31,7 +31,7 @@ Matching de canales:
 
 Tolerancia a fallos:
 - Si una fuente falla, se continúa con las demás.
-- Si TODAS fallan, se conserva el epg.json anterior (no se sobrescribe).
+- Si TODAS fallan, se conserva el data/epg.json anterior (no se sobrescribe).
 """
 
 import gzip
@@ -121,8 +121,8 @@ IGNORAR_FUENTE = {
     "iptv-epg-DO": ["Telemicro.dr", "telemicro.do@SD"],
 }
 
-CANALES_JSON_PATH = Path("tvdominicana.json")
-EPG_JSON_PATH = Path("epg.json")
+CANALES_JSON_PATH = Path("data/todosloscanales.json")
+EPG_JSON_PATH = Path("data/epg.json")
 
 # Rango temporal a extraer
 HORAS_ATRAS = 2
@@ -508,7 +508,7 @@ def main() -> None:
     # 1. Cargar canales
     canales = cargar_json_seguro(CANALES_JSON_PATH, default=[])
     if not isinstance(canales, list) or not canales:
-        log("ERROR: tvdominicana.json está vacío o no es una lista.")
+        log("ERROR: data/todosloscanales.json está vacío o no es una lista.")
         sys.exit(1)
 
     log(f"Canales cargados: {len(canales)}")
@@ -613,7 +613,7 @@ def main() -> None:
 
     if not lista_final:
         log("ADVERTENCIA: No se encontraron programas en ninguna fuente.")
-        log("Se conserva el epg.json anterior (si existe).")
+        log("Se conserva el data/epg.json anterior (si existe).")
         log("=" * 60)
         return
 
