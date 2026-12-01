@@ -34,20 +34,20 @@ jobs:
       - name: Instalar dependencias
         run: pip install "requests==2.32.3"
 
-      - name: Validar tvdominicana.json
+      - name: Validar data/todosloscanales.json
         run: |
           python - <<'PY'
           import json, pathlib
-          p = pathlib.Path("tvdominicana.json")
+          p = pathlib.Path("data/todosloscanales.json")
           if not p.exists():
-              print("ERROR: tvdominicana.json no existe. Abortando.")
+              print("ERROR: data/todosloscanales.json no existe. Abortando.")
               raise SystemExit(1)
           texto = p.read_text(encoding="utf-8-sig").strip()
           if not texto:
-              print("AVISO: tvdominicana.json está vacío. Abortando.")
+              print("AVISO: data/todosloscanales.json está vacío. Abortando.")
               raise SystemExit(0)
           data = json.loads(texto)
-          assert isinstance(data, list), "tvdominicana.json no es una lista plana"
+          assert isinstance(data, list), "data/todosloscanales.json no es una lista plana"
           print(f"OK: {len(data)} canales.")
           PY
 
@@ -56,20 +56,20 @@ jobs:
           PYTHONUNBUFFERED: "1"
         run: python scripts/generar_epg.py
 
-      - name: Validar epg.json generado
+      - name: Validar data/epg.json generado
         run: |
           python - <<'PY'
           import json, pathlib, sys
-          p = pathlib.Path("epg.json")
+          p = pathlib.Path("data/epg.json")
           if not p.exists():
-              print("::warning::epg.json no existe. No se generó guía.")
+              print("::warning::data/epg.json no existe. No se generó guía.")
               sys.exit(0)
           data = json.loads(p.read_text(encoding="utf-8-sig"))
           if not isinstance(data, list):
-              print("::error::epg.json no es una lista.")
+              print("::error::data/epg.json no es una lista.")
               sys.exit(1)
           if len(data) == 0:
-              print("::warning::epg.json está vacío. No se actualizará.")
+              print("::warning::data/epg.json está vacío. No se actualizará.")
               sys.exit(0)
           # Validar estructura mínima
           for prog in data[:10]:
@@ -85,7 +85,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: epg-resultado
-          path: epg.json
+          path: data/epg.json
           if-no-files-found: ignore
 
       - name: Guardar cambios (robusto)
@@ -97,17 +97,17 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
           # Solo añadir si el archivo existe y tiene contenido
-          if [ ! -f epg.json ]; then
-            echo "epg.json no existe. Nada que guardar."
+          if [ ! -f data/epg.json ]; then
+            echo "data/epg.json no existe. Nada que guardar."
             exit 0
           fi
 
-          if ! python -c "import json; d=json.load(open('epg.json')); assert len(d)>0" 2>/dev/null; then
-            echo "epg.json está vacío o es inválido. No se guarda."
+          if ! python -c "import json; d=json.load(open('data/epg.json')); assert len(d)>0" 2>/dev/null; then
+            echo "data/epg.json está vacío o es inválido. No se guarda."
             exit 0
           fi
 
-          git add epg.json
+          git add data/epg.json
 
           if git diff --cached --quiet; then
             echo "Sin cambios que guardar."
