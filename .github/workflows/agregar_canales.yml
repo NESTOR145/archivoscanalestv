@@ -35,9 +35,10 @@ jobs:
         run: |
           python - <<'PY'
           import json, pathlib
-          p = pathlib.Path("tvdominicana.json")
+          p = pathlib.Path("data/todosloscanales.json")
           if not p.exists():
               print(f"AVISO: {p} no existe. Se crea vacío.")
+              p.parent.mkdir(parents=True, exist_ok=True)
               p.write_text("[]", encoding="utf-8")
           else:
               texto = p.read_text(encoding="utf-8-sig").strip()
@@ -59,7 +60,7 @@ jobs:
         run: |
           python - <<'PY'
           import json, pathlib, sys
-          p = pathlib.Path("tvdominicana.json")
+          p = pathlib.Path("data/todosloscanales.json")
           data = json.loads(p.read_text(encoding="utf-8-sig"))
 
           errores = []
@@ -109,7 +110,7 @@ jobs:
         with:
           name: agregar-resultado
           path: |
-            tvdominicana.json
+            data/todosloscanales.json
           if-no-files-found: ignore
 
       - name: Guardar cambios (robusto)
@@ -120,7 +121,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-          git add tvdominicana.json
+          git add data/todosloscanales.json
 
           if git diff --cached --quiet; then
             echo "Sin cambios que guardar."
