@@ -26,9 +26,9 @@ from canales_common import (
     probar_enlace,
 )
 
-JSON_PATH = Path("tvdominicana.json")
-ESTADO_PATH = Path("estado_tvdominicana.json")
-LOG_PATH = Path("canales_eliminados.log")
+JSON_PATH = Path("data/todosloscanales.json")
+ESTADO_PATH = Path("data/estado_tvdominicana.json")
+LOG_PATH = Path("data/canales_eliminados.log")
 
 MAX_FALLOS = int(os.getenv("MAX_FALLOS", "6"))
 UMBRAL_ABORTO = 0.9
@@ -67,7 +67,7 @@ def id_canal(canal):
 
 def main():
     if not JSON_PATH.exists():
-        log("ERROR: no existe tvdominicana.json")
+        log("ERROR: no existe data/todosloscanales.json")
         sys.exit(1)
 
     canales = cargar_json_seguro(JSON_PATH)
