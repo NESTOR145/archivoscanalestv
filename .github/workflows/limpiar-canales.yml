@@ -44,7 +44,7 @@ jobs:
         run: |
           python - <<'PY'
           import json, pathlib
-          p = pathlib.Path("tvdominicana.json")
+          p = pathlib.Path("data/todosloscanales.json")
           if not p.exists():
               print(f"ERROR: {p} no existe.")
               raise SystemExit(1)
@@ -69,9 +69,9 @@ jobs:
         with:
           name: limpiar-resultado
           path: |
-            tvdominicana.json
-            estado_tvdominicana.json
-            canales_eliminados.log
+            data/todosloscanales.json
+            data/estado_tvdominicana.json
+            data/canales_eliminados.log
           if-no-files-found: ignore
 
       - name: Guardar cambios (robusto)
@@ -83,9 +83,9 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
           FILES=""
-          [ -f tvdominicana.json ] && FILES="$FILES tvdominicana.json"
-          [ -f estado_tvdominicana.json ] && FILES="$FILES estado_tvdominicana.json"
-          [ -f canales_eliminados.log ] && FILES="$FILES canales_eliminados.log"
+          [ -f data/todosloscanales.json ] && FILES="$FILES data/todosloscanales.json"
+          [ -f data/estado_tvdominicana.json ] && FILES="$FILES data/estado_tvdominicana.json"
+          [ -f data/canales_eliminados.log ] && FILES="$FILES data/canales_eliminados.log"
 
           if [ -z "$FILES" ]; then
             echo "No hay archivos que guardar."
