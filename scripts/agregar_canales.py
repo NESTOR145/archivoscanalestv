@@ -33,7 +33,7 @@ JSON_PATH = Path("data/todosloscanales.json")
 
 # --- CONFIGURACIÓN DE LISTAS REMOTAS ---
 URLS_SIN_FILTRO = [
-    "https://raw.githubusercontent.com/NESTOR145/miscanalesdetv/refs/heads/main/todosmiscanales.m3u",
+    "https://raw.githubusercontent.com/NESTOR145/archivoscanalestv/refs/heads/main/milista.m3u",
     "https://iptv-org.github.io/iptv/countries/do.m3u",
     "https://iptv-org.github.io/iptv/countries/pe.m3u",
     "https://iptv-org.github.io/iptv/countries/cl.m3u",
