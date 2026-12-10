@@ -254,7 +254,8 @@
     "logo": "https://imgur.com/FkHqqsi.jpg",
     "url": "https://streamunoapp.com:3331/live/rocavisiontvlive.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "RocavisionTV.do@SD"
+    "tvg-id": "RocavisionTV.do@SD",
+    "country": "DO"
   },
   {
     "name": "ZONA VISION TV",
@@ -469,7 +470,8 @@
     "logo": "https://i.postimg.cc/26xNRTf5/CANALDA-TV.jpg",
     "url": "https://canalda.rgradio.net:3084/live/canaldalive.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "canaldatv.do@SD"
+    "tvg-id": "canaldatv.do@SD",
+    "country": "DO"
   },
   {
     "name": "CANANGA DIGITAL",
