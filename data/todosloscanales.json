@@ -250,6 +250,13 @@
     "country": "DO"
   },
   {
+    "name": "Rocavision TV [Not 24/7]",
+    "logo": "https://imgur.com/FkHqqsi.jpg",
+    "url": "https://streamunoapp.com:3331/live/rocavisiontvlive.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "RocavisionTV.do@SD"
+  },
+  {
     "name": "ZONA VISION TV",
     "logo": "https://i.postimg.cc/pVkT2fNP/ZONA-VISION-TV.jpg",
     "url": "https://ds.tvabierta.net/memfs/b295f254-7af9-45e4-bfc6-7e0bba41929d.m3u8",
@@ -456,6 +463,13 @@
     "group-title": "DOMINICANOS",
     "tvg-id": "CanalMultivision.do@SD",
     "country": "DO"
+  },
+  {
+    "name": "CANALDA TV",
+    "logo": "https://i.postimg.cc/26xNRTf5/CANALDA-TV.jpg",
+    "url": "https://canalda.rgradio.net:3084/live/canaldalive.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "canaldatv.do@SD"
   },
   {
     "name": "CANANGA DIGITAL",
@@ -2133,6 +2147,13 @@
     "tvg-id": "bjtjme"
   },
   {
+    "name": "Bom Cine (576p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Logo-bom.svg/960px-Logo-bom.svg.png",
+    "url": "https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8",
+    "group-title": "PELICULAS Y SERIES",
+    "tvg-id": "BomCine.es@SD"
+  },
+  {
     "name": "CINDIE TV (1080p)",
     "logo": "https://a.jsrdn.com/hls/23208/cindie-tv/logo_20250225_222520_68.png",
     "url": "https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8",
@@ -2966,6 +2987,13 @@
     "tvg-id": "SonyMoviesLatinAmerica.us@SD"
   },
   {
+    "name": "Squirrel (576p)",
+    "logo": "https://i.imgur.com/9y8VcBr.png",
+    "url": "https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8",
+    "group-title": "PELICULAS Y SERIES",
+    "tvg-id": "Squirrel.es@SD"
+  },
+  {
     "name": "Squirrel 2 (576p)",
     "logo": "https://i.imgur.com/BDv4ubA.png",
     "url": "https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8",
@@ -3271,6 +3299,13 @@
     "url": "https://jmp2.uk/plu-6254598f5083f800076d8563.m3u8",
     "group-title": "ANIME-INFANTIL",
     "tvg-id": "BobEsponjaPantalonesCuadrados.us@LatAm"
+  },
+  {
+    "name": "Boing (Spain)",
+    "logo": "https://i.imgur.com/nUYuCAP.png",
+    "url": "http://digisat.ddns.net:4022/udp/239.0.5.177:8208",
+    "group-title": "ANIME-INFANTIL",
+    "tvg-id": "Boing.es@SD"
   },
   {
     "name": "Boomerang (United States) (720p)",
@@ -6255,6 +6290,13 @@
     "tvg-id": "SalsaGordaTelevision.co@SD"
   },
   {
+    "name": "Salsa Latina FM (720p)",
+    "logo": "https://i.imgur.com/uDJPCju.png",
+    "url": "https://tv.streamingmedia.com.co/live/salsa-latina-fm/index.m3u8",
+    "group-title": "MUSICA",
+    "tvg-id": "SalsaLatinaFM.co@SD"
+  },
+  {
     "name": "SanjuaneraTV (1080p)",
     "logo": "https://i.imgur.com/QB3tz0d.png",
     "url": "https://live.obslivestream.com/sanjuanera/index.m3u8",
@@ -6887,6 +6929,13 @@
     "url": "https://video0.rogohosting.com:19360/8006/8006.m3u8",
     "group-title": "RELIGION Y CULTURA",
     "tvg-id": "CostaRicaChannel.cr@SD"
+  },
+  {
+    "name": "Cristiaccion Plus (720p)",
+    "logo": "https://i.imgur.com/bfVfNsw.png",
+    "url": "https://edge.teveo.net/live/AeABXf-PqpGyr88FNcEJ8K1kRJ7q9_7ogXmjYN1fPNUHaVjK5j7lvpclUoaWvsvbir0EDXPiv-kOY3XcB1isVvsBzDRsRpVm3bV86-K9A6mmpw2RsQ/playlist.m3u8",
+    "group-title": "RELIGION Y CULTURA",
+    "tvg-id": "CristiaccionPlus.co@SD"
   },
   {
     "name": "CRISTO VISION CANAL 31",
@@ -8153,9 +8202,9 @@
   {
     "name": "COSMOS TV",
     "logo": "https://i.postimg.cc/P53M37qL/COSMOS-TV.jpg",
-    "url": "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8",
+    "url": "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8",
     "group-title": "VARIEDADES",
-    "tvg-id": "cosmos"
+    "tvg-id": "CosmosTv.ar@HD"
   },
   {
     "name": "Crimen & Historia (720p)",
@@ -8593,9 +8642,9 @@
   {
     "name": "IMAGEN TV",
     "logo": "https://i.postimg.cc/9MLSV44z/IMAGEN-TV.png",
-    "url": "https://cdn.streamhispanatv.net:3587/live/imagentvlive.m3u8",
+    "url": "https://igd-it-runtime.otteravision.com/igd/it/it.m3u8",
     "group-title": "VARIEDADES",
-    "tvg-id": "imagentv"
+    "tvg-id": "ImagenTV.mx@SD"
   },
   {
     "name": "IMPACTO TV",
@@ -8960,6 +9009,13 @@
     "url": "https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "NHKWorldPremium.jp@SD"
+  },
+  {
+    "name": "Nortena Tv (1080p)",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjxdsPdnBB5hs1XZHDHtf0p8T861Vl1UlHE1ljD_IEtI9KlFtEAYsesMHh8RLuW6nIFLY&usqp=CAU",
+    "url": "https://vs20.live.opencaster.com/nortena933fm_00010364/index.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "NortenaTv.ve@HD"
   },
   {
     "name": "NowMedia Television Spanish (1080p)",
@@ -9740,7 +9796,7 @@
   {
     "name": "+tdp",
     "logo": "https://graph.facebook.com/teledeporteRTVE/picture?width=200&height=200",
-    "url": "https://ztnr.rtve.es/ztnr/6712432.m3u8",
+    "url": "https://ztnr.rtve.es/ztnr/6712411.m3u8",
     "group-title": "GENERAL"
   },
   {
@@ -10076,6 +10132,13 @@
     "tvg-id": "ATV.pe@SD"
   },
   {
+    "name": "ATV Colombia",
+    "logo": "https://i.imgur.com/C4KVCRp.jpeg",
+    "url": "https://movil.ejeserver.com/live/atvcol.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "ATVColombia.co@SD"
+  },
+  {
     "name": "ATV Sur (1080p)",
     "logo": "https://i.imgur.com/LnyVa5H.png",
     "url": "http://190.93.224.42/ATV-SUR/index.m3u8",
@@ -10274,9 +10337,9 @@
   {
     "name": "Canal 1 (Colombia) (1080p)",
     "logo": "https://i.imgur.com/YFywPLC.png",
-    "url": "http://190.109.2.92:8000/play/a010/index.m3u8",
+    "url": "https://vid.canal1cr.com:3424/multi_live/play_720.m3u8",
     "group-title": "GENERAL",
-    "tvg-id": "Canal1.co@SD"
+    "tvg-id": "Canal1.cr@SD"
   },
   {
     "name": "Canal 1 Nuble (1080p)",
@@ -10288,7 +10351,7 @@
   {
     "name": "Canal 10 (El Salvador) (720p)",
     "logo": "https://i.imgur.com/y2ppMnY.png",
-    "url": "https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8",
+    "url": "http://186.33.57.100:8000/play/a1xa/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "Canal10.sv@SD"
   },
@@ -10788,6 +10851,13 @@
     "tvg-id": "CanalALMA.uy@SD"
   },
   {
+    "name": "Canal C (720p)",
+    "logo": "https://i.imgur.com/0ff3XdX.png",
+    "url": "https://edge.teveo.net/live/AeABOlYHoQDRhjDuzE8yZuPnxYgy8KguQj3-RcKWFrJe5mP5_c8G23Jd-F0S87B3iFD1wUWAna7a3xsv51YUYPQdL1TbVkViD4q-usyf3VZoGdqRlA/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "CanalC.co@SD"
+  },
+  {
     "name": "Canal C del Zulia (1080p)",
     "logo": "https://i.imgur.com/ew44KOZ.png",
     "url": "https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8",
@@ -10810,6 +10880,13 @@
     "url": "http://138.121.15.230:9002/CANAL-CAPITAL/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "CanalCapital.co@SD"
+  },
+  {
+    "name": "Canal Cartagena (1080p)",
+    "logo": "https://i.imgur.com/1GSOBQO.png",
+    "url": "https://edge.teveo.net/live/AeABZ8RuZMgANNctBwFHTmmkz-S1iw7OR8vjN8_sLs6rY0NNJ4IBRBcHqXbiMICuHVQBMuAXmnuHkdwJT8Z4lkjMI6rXEuefPfFSAxl80xK2Eo5ALA/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "CanalCartagena.co@SD"
   },
   {
     "name": "Canal CHD",
@@ -11403,6 +11480,13 @@
     "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/23.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "ElTreceInternacionalLatinAmerica.ar@SD"
+  },
+  {
+    "name": "ElCanal.co (720p)",
+    "logo": "https://i.imgur.com/gSZcZO5.png",
+    "url": "https://edge.teveo.net/live/AeABskqaIsX1WZKZS3r45zTVRuvVFlIj3DyBnnUwbuU4zTF2AeO8WR7LUmMWN1uQvJ40x8117Npbd9NnklFPpzNXIENSbFHRowiangOw2pQiIc6lmg/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "ElCanalco.co@SD"
   },
   {
     "name": "En Linea Maule (720p)",
@@ -12723,9 +12807,9 @@
   {
     "name": "RTP (Peru) (720p)",
     "logo": "https://i.imgur.com/nHMqAHn.jpeg",
-    "url": "https://live-evg7.tv360.bitel.com.pe/bitel/rtp/playlist.m3u8",
+    "url": "http://190.181.61.93:8000/play/a00n/index.m3u8",
     "group-title": "GENERAL",
-    "tvg-id": "RTP.pe@SD"
+    "tvg-id": "RTP.bo@SD"
   },
   {
     "name": "RTQ Queretaro (1080p)",
@@ -12820,6 +12904,13 @@
     "url": "https://pantera1-100gb-cl-movistar.dps.live/smtv/smtv.smil/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "SantaMariaTelevision.cl@SD"
+  },
+  {
+    "name": "Satel Canal 4",
+    "logo": "https://i.imgur.com/DCBjzd6.png",
+    "url": "https://server.asilivehd.com/live/canal4tv.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "SatelCanal4.co@SD"
   },
   {
     "name": "SelvaTV (1080p)",
@@ -13136,6 +13227,13 @@
     "tvg-id": "Teleamazonas.ec@Quito"
   },
   {
+    "name": "TeleAndes (720p)",
+    "logo": "https://i.imgur.com/0kZrwD3.png",
+    "url": "https://eu1.servers10.com:8081/teleandes/index.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "TeleAndes.co@SD"
+  },
+  {
     "name": "Teleangol (720p)",
     "logo": "https://i.imgur.com/nhPFGs8.png",
     "url": "https://pantera1-100gb-cl-movistar.dps.live/teleangol/teleangol.smil/playlist.m3u8",
@@ -13269,6 +13367,13 @@
     "tvg-id": "Telepacifico.co@SD"
   },
   {
+    "name": "Telepetroleo (720p)",
+    "logo": "https://i.imgur.com/lvlzOCs.png",
+    "url": "https://edge.teveo.net/live/AeABzztR4HGO7DDwh76zg0m4PVY0CpPGiRVg5Ni5F0D18guUzoddtPfttbSg2rP9G1MvpIHXAS_RP8FjlMZNiD6tVF5bcTHDS9mhxpanRfPaY1ufAQ/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "Telepetroleo.co@SD"
+  },
+  {
     "name": "Telerama (240p) [Not 24/7]",
     "logo": "https://i.imgur.com/whIRrjo.png",
     "url": "https://play.once.net.ec/telerama/live.tv/538.m3u8",
@@ -13284,6 +13389,13 @@
       "Referer": "https://teleredtelevision.com/"
     },
     "tvg-id": "TeleredTelevision.cr@SD"
+  },
+  {
+    "name": "TeleSucre (1080p)",
+    "logo": "https://i.imgur.com/ho52xUP.jpeg",
+    "url": "https://edge.teveo.net/live/AeABJJCCSJdweS6WIv5LUdM6sCAS7nLlpTST7azpzMLb66Hsq5maaw3AS2YqCH5ZRo2HqwahpZVchLRAMrR0bXAglC7EMhLOz0EEvsa0j3-MUXbwKQ/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "TeleSucre.co@SD"
   },
   {
     "name": "Telesystem TV (720p)",
@@ -13781,6 +13893,13 @@
     "url": "http://tvn.obix.tv:1935/TVN/CH14.stream_720p/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "TVN14.cr@SD"
+  },
+  {
+    "name": "TVN Global",
+    "logo": "https://i.imgur.com/1TcZUzH.png",
+    "url": "https://videostreaming2.vsgtech.co:3470/live/canaltvnlive.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "TVNGlobal.co@SD"
   },
   {
     "name": "TVO San Vicente (720p)",
