@@ -881,6 +881,13 @@
     "country": "DO"
   },
   {
+    "name": "JIMANI TV",
+    "logo": "https://i.postimg.cc/k4Mq5LsS/JIMANI-TV.jpg",
+    "url": "https://cloud2.streaminglivehd.com:1936/8246/8246/playlist.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "jimanitv.do@SD"
+  },
+  {
     "name": "JPD TV [Not 24/7]",
     "logo": "https://i0.wp.com/juanpabloduartetv.com/wp-content/uploads/2024/08/logo-JPDTV-100-x-100.png",
     "url": "https://imagenuniversaltv.net:3026/live/juanpabloduartetvlive.m3u8",
@@ -911,6 +918,13 @@
     "group-title": "DOMINICANOS",
     "tvg-id": "LaHoraTV.do@HD",
     "country": "DO"
+  },
+  {
+    "name": "LA REYNA TV",
+    "logo": "https://i.postimg.cc/6qWkhwzN/LA-REYNA-TV.jpg",
+    "url": "https://cloud2.streaminglivehd.com:1936/lareinatv/lareinatv/playlist.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "lareynatv.do@SD"
   },
   {
     "name": "LA RUTA TV",
@@ -5568,6 +5582,13 @@
     "url": "https://www.streaming507.net:19360/videofabulosa/videofabulosa.m3u8",
     "group-title": "MUSICA",
     "tvg-id": "FabulosaEstereo1005FM.pa@SD"
+  },
+  {
+    "name": "Farra Play (576p)",
+    "logo": "https://i.imgur.com/bXWzstH.png",
+    "url": "https://stream.farra.com.py/live/farra_low.m3u8",
+    "group-title": "MUSICA",
+    "tvg-id": "FarraPlay.py@SD"
   },
   {
     "name": "Fiesta TV",
