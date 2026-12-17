@@ -5179,13 +5179,6 @@
     "tvg-id": "RedBullTV.at@ES"
   },
   {
-    "name": "Sqala TV (720p)",
-    "logo": "https://i.imgur.com/DJ05m8s.png",
-    "url": "https://live-evg8.tv360.bitel.com.pe/bitel/studiotvhuanta/playlist.m3u8",
-    "group-title": "DEPORTES",
-    "tvg-id": "SqalaTV.pe@SD"
-  },
-  {
     "name": "Teledeporte (720p) [Geo-blocked]",
     "logo": "https://i.ibb.co/0jxLdjnY/TDP.png",
     "url": "https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8",
@@ -6847,13 +6840,6 @@
     "tvg-id": "Asomavision.ec@SD"
   },
   {
-    "name": "Audaz TV (432p) [Not 24/7]",
-    "logo": "https://i.imgur.com/QtCgtZq.jpg",
-    "url": "https://cloud2.streaminglivehd.com:1936/8264/8264/playlist.m3u8",
-    "group-title": "RELIGION Y CULTURA",
-    "tvg-id": "AudazTV.ve@SD"
-  },
-  {
     "name": "BAMOS TV (1080p) [Not 24/7]",
     "logo": "https://i.imgur.com/ntK4D64.png",
     "url": "https://video2.getstreamhosting.com:19360/8092/8092.m3u8",
@@ -7635,13 +7621,6 @@
     "url": "https://cdnbarinas.tvzamora.com/showven/index.m3u8",
     "group-title": "RELIGION Y CULTURA",
     "tvg-id": "ShowVenTV.ve@SD"
-  },
-  {
-    "name": "Sion TV (1080p)",
-    "logo": "https://i.imgur.com/qeroYLq.png",
-    "url": "https://tv.streamcasthd.com:3536/live/siontvlive.m3u8",
-    "group-title": "RELIGION Y CULTURA",
-    "tvg-id": "SionTV.ar@SD"
   },
   {
     "name": "Suyai TV (1080p)",
@@ -9021,13 +9000,6 @@
     "tvg-id": "limontv"
   },
   {
-    "name": "LOGOS TV",
-    "logo": "https://i.postimg.cc/RV6xJryx/LOGOS-TV.jpg",
-    "url": "https://streamer1.streamhost.org/salive/logosH/master.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "logostv"
-  },
-  {
     "name": "LUNA VISION",
     "logo": "https://i.postimg.cc/bwhwSmhS/LUNA_VISION.jpg",
     "url": "https://cdn.streamhispanatv.net:3670/live/lunavisionlive.m3u8",
@@ -9789,13 +9761,6 @@
     "url": "https://webcato.laouy.win/canal/index.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "UCSGTV.ec@SD"
-  },
-  {
-    "name": "UMAGTV (720p)",
-    "logo": "https://i.imgur.com/biXepTU.png",
-    "url": "https://tls-cl.cdnz.cl/umag1/ngrp:live_all/playlist.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "UMAGTV.cl@SD"
   },
   {
     "name": "UMC TV (720p)",
@@ -14582,13 +14547,6 @@
     "url": "https://unlimited1-us.dps.live/tvr/tvr.smil/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "TVR.cl@SD"
-  },
-  {
-    "name": "TVSA Public Channel (720p)",
-    "logo": "https://i.imgur.com/3Om5TUc.png",
-    "url": "https://edge-f.swagit.com/live/sanantoniotx/live-2-a/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "TVSAPublicChannel.us@SD"
   },
   {
     "name": "TVU (1080p)",
