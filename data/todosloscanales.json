@@ -12608,13 +12608,6 @@
     "tvg-id": "NSTV.co@SD"
   },
   {
-    "name": "Nuestra Imagen TV (720p)",
-    "logo": "https://i.imgur.com/sknLXZI.jpeg",
-    "url": "https://live.tvcontrolcp.com:1936/tvnitelevision/tvnitelevision/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "NuestraImagenTV.gt@SD"
-  },
-  {
     "name": "Nuestra Tele Internacional (1080p)",
     "logo": "https://i.imgur.com/JoGQqmP.png",
     "url": "https://stream1.bitred.cl/nuestra-tele/index.m3u8",
