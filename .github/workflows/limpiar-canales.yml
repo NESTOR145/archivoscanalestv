@@ -85,7 +85,8 @@ jobs:
           FILES=""
           [ -f data/todosloscanales.json ] && FILES="$FILES data/todosloscanales.json"
           [ -f data/estado_tvdominicana.json ] && FILES="$FILES data/estado_tvdominicana.json"
-          [ -f data/canales_eliminados.log ] && FILES="$FILES data/canales_eliminados.log"
+          # data/canales_eliminados.log NO se versiona en Git: está en .gitignore
+          # y se sube como artifact en el paso anterior.
 
           if [ -z "$FILES" ]; then
             echo "No hay archivos que guardar."
