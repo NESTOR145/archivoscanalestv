@@ -4324,13 +4324,6 @@
     "tvg-id": "M95TelevisionMarbella.es@SD"
   },
   {
-    "name": "Maya TV",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Maya_TV_logo.png/960px-Maya_TV_logo.png",
-    "url": "https://media.streambrothers.com:19360/8036/8036.m3u8",
-    "group-title": "NOTICIAS",
-    "tvg-id": "MayaTV.hn@SD"
-  },
-  {
     "name": "Mega TV (Paraguay) (1080p)",
     "logo": "https://i.imgur.com/CaA7l86.png",
     "url": "https://www.desde-paraguay.com/mega.m3u8",
@@ -8725,13 +8718,6 @@
     "url": "https://live-evg8.tv360.bitel.com.pe/bitel/girovisualSRT-TRA/playlist.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "Girovisual.cl@SD"
-  },
-  {
-    "name": "GO TV (720p)",
-    "logo": "https://i.ibb.co/jkvYVyz/Captura.png",
-    "url": "https://rds3.desdeparaguay.net/gotv/gotv/playlist.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "GOTV.py@SD"
   },
   {
     "name": "GRACIA TV",
