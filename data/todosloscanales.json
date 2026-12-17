@@ -4009,6 +4009,13 @@
     "tvg-id": "324.TV"
   },
   {
+    "name": "4Dmas Noticias TV (1080p) [Not 24/7]",
+    "logo": "https://i.ibb.co/1fb5BtN/unnamed.png",
+    "url": "https://rds3.desdeparaguay.net/4dmasnoticiastv/4dmasnoticiastv/playlist.m3u8",
+    "group-title": "NOTICIAS",
+    "tvg-id": "4DmasNoticiasTV.py@SD"
+  },
+  {
     "name": "A24 Paraguay (1080p)",
     "logo": "https://i.imgur.com/XWBmjBk.png",
     "url": "https://a24-live.argosworkspace.com/a24/index.m3u8",
@@ -7918,6 +7925,13 @@
     "url": "http://138.121.15.230:9002/A&E/index.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "AELatinAmerica.us@Panregional"
+  },
+  {
+    "name": "AbejalesTV (720p)",
+    "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEgao1fVZ7tV_ExJErlM5JsI8Rxv5TXJSU7ZE6p-g_qSXOiRKrAjCmX650Aw1PYv6cPqML3eKDQGZ_Z5BPYpeLwwAbZay3g4mpTVBW9Xs5D9nEVPD1i9xfOKQsRCFrOJhBgRt9L9yhfLimbu7S4Ozio2tiZ5uc45lRtyS6RjMpI-Ts1n2m_THG8K19R4STns=w800",
+    "url": "https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "AbejalesTV.ve@HD"
   },
   {
     "name": "ADA TV",
@@ -14778,6 +14792,13 @@
     "url": "http://45.170.130.224:8000/play/a025/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "ViaX.cl@SD"
+  },
+  {
+    "name": "Villa Elisa Radio TV (1080p)",
+    "logo": "https://i.imgur.com/ryzCsvy.jpg",
+    "url": "https://copacogen.desdeparaguay.net/villaelisatv/villaelisatv/playlist.m3u8?admin=nacion",
+    "group-title": "GENERAL",
+    "tvg-id": "VillaElisaRadioTV.py@SD"
   },
   {
     "name": "Villa Mantero TV",
