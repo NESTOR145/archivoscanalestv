@@ -75,14 +75,6 @@
     "country": "DO"
   },
   {
-    "name": "TELEANTILLAS",
-    "logo": "https://i.imgur.com/G1pJZkC.png",
-    "url": "https://hls.tvabierta.net/hls/010.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "teleantillas.do@SD",
-    "country": "DO"
-  },
-  {
     "name": "COLOR VISION 9",
     "logo": "https://i.postimg.cc/251jSZT2/COLOR-VISION.png",
     "url": "https://cdn4.wind.do/streams/colorvision/colorvision_master.m3u8",
@@ -162,14 +154,6 @@
     "url": "https://edge.essastream.com/noticias16/tracks-v1a1/mono.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "noticias16.do@SD",
-    "country": "DO"
-  },
-  {
-    "name": "CDN DEPORTES",
-    "logo": "https://i.postimg.cc/qqbHm7md/CDN-DEPORTES.jpg",
-    "url": "https://hls.tvabierta.net/hls/036.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "cdndeportes.do@SD",
     "country": "DO"
   },
   {
@@ -589,14 +573,6 @@
     "country": "DO"
   },
   {
-    "name": "Coral 39 (1080p) [Not 24/7]",
-    "logo": "https://i.imgur.com/k6cv9A9.png",
-    "url": "https://hls.tvabierta.net/hls/039.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "Coral39.do@SD",
-    "country": "DO"
-  },
-  {
     "name": "COTUBANAMA DIGITAL",
     "logo": "https://i.postimg.cc/CKQLczPm/COTUBANAMA-DIGITAL.jpg",
     "url": "https://host.streamingnation.live/p/3588/hybrid/play.m3u8",
@@ -885,7 +861,8 @@
     "logo": "https://i.postimg.cc/k4Mq5LsS/JIMANI-TV.jpg",
     "url": "https://cloud2.streaminglivehd.com:1936/8246/8246/playlist.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "jimanitv.do@SD"
+    "tvg-id": "jimanitv.do@SD",
+    "country": "DO"
   },
   {
     "name": "JPD TV [Not 24/7]",
@@ -924,7 +901,8 @@
     "logo": "https://i.postimg.cc/6qWkhwzN/LA-REYNA-TV.jpg",
     "url": "https://cloud2.streaminglivehd.com:1936/lareinatv/lareinatv/playlist.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "lareynatv.do@SD"
+    "tvg-id": "lareynatv.do@SD",
+    "country": "DO"
   },
   {
     "name": "LA RUTA TV",
@@ -1103,14 +1081,6 @@
     "country": "DO"
   },
   {
-    "name": "Montones TV (720p) [Not 24/7]",
-    "logo": "https://montonestv.com/wp-content/uploads/2025/11/montones-logo.png",
-    "url": "https://183.giatvcdn.com/ssh101/ssh101/montonestv1/playlist.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "MontonesTV.do@HD",
-    "country": "DO"
-  },
-  {
     "name": "MORRO TV",
     "logo": "https://i.postimg.cc/tC8MF28C/MORRO-TV.png",
     "url": "https://cdnfox.hostlagarto.com/morrotv/index.m3u8",
@@ -1285,14 +1255,6 @@
     "url": "https://ss2.tvrdomi.com:1936/puntotvdigital/puntotvdigital/playlist.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "PuntoTVDigital40.do@SD",
-    "country": "DO"
-  },
-  {
-    "name": "QUISQUEYA LA BELLA TV",
-    "logo": "https://i.postimg.cc/3wW6pNZd/QUISQUEYA-LA-BELLA-TV.jpg",
-    "url": "https://ss2.tvrdomi.com:1936/quisqueyalabella/quisqueyalabella/chunklist_w20117411.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "quisqueyalabellatv.do@SD",
     "country": "DO"
   },
   {
@@ -1632,14 +1594,6 @@
     "country": "DO"
   },
   {
-    "name": "Telemedios Canal 8 (1080p) [Not 24/7]",
-    "logo": "https://i.imgur.com/xhEAw7z.png",
-    "url": "https://hls.tvabierta.net/hls/008.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "TelemediosCanal8.do@SD",
-    "country": "DO"
-  },
-  {
     "name": "Telemetro TV [Not 24/7]",
     "logo": "https://imgur.com/Ck2NL0t.png",
     "url": "https://streamunoapp.com:3366/live/telemetrolive.m3u8",
@@ -1717,14 +1671,6 @@
     "url": "http://server3.prostudionetwork.com:1945/teleunion/TU/playlist.m3u8?PlaylistM3UCL",
     "group-title": "DOMINICANOS",
     "tvg-id": "teleunion.do@SD",
-    "country": "DO"
-  },
-  {
-    "name": "Teleuniverso (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/gQev8ST.png",
-    "url": "https://hls.tvabierta.net/hls/029.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "Teleuniverso.do@SD",
     "country": "DO"
   },
   {
@@ -2017,14 +1963,6 @@
     "url": "https://tele-stream.telecasa.net/live/st1/yunavision-hd/index.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "Yunavision.do@SD",
-    "country": "DO"
-  },
-  {
-    "name": "ZINC NOMBRE TV",
-    "logo": "https://i.postimg.cc/B6dyZvt2/ZINC-NOMBRE.jpg",
-    "url": "https://5790d294af2dc.streamlock.net/zincnombretv/live/playlist.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "zincnombretv.do@SD",
     "country": "DO"
   },
   {
@@ -3151,13 +3089,6 @@
     "tvg-id": "TheNewDetectives.us@LatAm"
   },
   {
-    "name": "TODO CINE",
-    "logo": "https://i.postimg.cc/Hs7p03dt/TODO-CINE.jpg",
-    "url": "https://aegis-cloudfront-1.tubi.video/be9224ff-0bff-440d-aa84-40afcb2150b5/playlist.m3u8",
-    "group-title": "PELICULAS Y SERIES",
-    "tvg-id": "todocine"
-  },
-  {
     "name": "TVE Star (576p)",
     "logo": "https://i.ibb.co/j98NY8Mr/starcolor.png",
     "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_576.m3u8",
@@ -4047,13 +3978,6 @@
     "tvg-id": "324.TV"
   },
   {
-    "name": "4Dmas Noticias TV (1080p) [Not 24/7]",
-    "logo": "https://i.ibb.co/1fb5BtN/unnamed.png",
-    "url": "https://rds3.desdeparaguay.net/4dmasnoticiastv/4dmasnoticiastv/playlist.m3u8",
-    "group-title": "NOTICIAS",
-    "tvg-id": "4DmasNoticiasTV.py@SD"
-  },
-  {
     "name": "A24 Paraguay (1080p)",
     "logo": "https://i.imgur.com/XWBmjBk.png",
     "url": "https://a24-live.argosworkspace.com/a24/index.m3u8",
@@ -4353,13 +4277,6 @@
     "url": "https://dai.google.com/linear/hls/event/oYQGDqEGTmGdHE_fz9oLlg/master.m3u8",
     "group-title": "NOTICIAS",
     "tvg-id": "LatinaNoticias247.pe@SD"
-  },
-  {
-    "name": "Le Monde en 24h",
-    "logo": "https://i.imgur.com/2igwi7g.png",
-    "url": "https://stream.berosat.live/hls/monde24h-tv-index/monde24h-tv-index.m3u8",
-    "group-title": "NOTICIAS",
-    "tvg-id": "LeMondeen24h.cd@SD"
   },
   {
     "name": "Lenca TV (720p) [Not 24/7]",
@@ -5382,13 +5299,6 @@
     "tvg-id": "activatv"
   },
   {
-    "name": "Alcance FM PLAY TV",
-    "logo": "https://i.imgur.com/ymcWecA.png",
-    "url": "https://video.wilohosting.com:19360/alcancefmtv/alcancefmtv.m3u8",
-    "group-title": "MUSICA",
-    "tvg-id": "AlcanceFMPLAYTV.py@SD"
-  },
-  {
     "name": "Audiokiss (1080p)",
     "logo": "https://www.audiokiss.com/audiokiss/wp-content/uploads/sites/4/2021/02/Audio_kiss800-768x405.png",
     "url": "https://master.tucableip.com/audiokisstv/index.m3u8",
@@ -5589,13 +5499,6 @@
     "url": "https://stream.farra.com.py/live/farra_low.m3u8",
     "group-title": "MUSICA",
     "tvg-id": "FarraPlay.py@SD"
-  },
-  {
-    "name": "Fiesta TV",
-    "logo": "https://i.imgur.com/42wImV2.png",
-    "url": "https://panelvideo1.intermediahost.co:3286/live/ruzfpkqklive.m3u8",
-    "group-title": "MUSICA",
-    "tvg-id": "FiestaTV.co@SD"
   },
   {
     "name": "FM Mundo (1080p)",
@@ -6081,13 +5984,6 @@
     "logo": "https://graph.facebook.com/ONFM93.8/picture?width=200&height=200",
     "url": "https://5ce9406b73c33.streamlock.net/ONFM/livestream/master.m3u8",
     "group-title": "MUSICA"
-  },
-  {
-    "name": "Onda 15 TV (224p)",
-    "logo": "https://i.imgur.com/mUrZz9O.png",
-    "url": "https://cloudvideo.servers10.com:8081/8034/index.m3u8",
-    "group-title": "MUSICA",
-    "tvg-id": "Onda15TV.es@SD"
   },
   {
     "name": "Onda Valencia TV (720p)",
@@ -6969,13 +6865,6 @@
     "tvg-id": "30bethel"
   },
   {
-    "name": "Canal 6 Viento Recio",
-    "logo": "https://i.imgur.com/liyTNzK.png",
-    "url": "https://stmvideo6.livecastv.com/vientorecio/vientorecio/playlist.m3u8",
-    "group-title": "RELIGION Y CULTURA",
-    "tvg-id": "Canal6VientoRecio.ar@SD"
-  },
-  {
     "name": "CANAL CINE DIOS",
     "logo": "https://i.postimg.cc/cL44Pp6S/CANAL-CINE-DIOS.png",
     "url": "https://canal.mediaserver.com.co/live/cinedios.m3u8",
@@ -7438,13 +7327,6 @@
     "url": "https://streamtv.intervenhosting.net:3403/hybrid/play.m3u8",
     "group-title": "RELIGION Y CULTURA",
     "tvg-id": "LGDTelevision.ve@SD"
-  },
-  {
-    "name": "LLBN TV Latino (480p)",
-    "logo": "https://i.imgur.com/WsOfy19.png",
-    "url": "https://brightstar-latino-pull-secure.akamaized.net/brightstarlatino/stream.m3u8",
-    "group-title": "RELIGION Y CULTURA",
-    "tvg-id": "LLBNTVLatino.us@SD"
   },
   {
     "name": "Luz Naciente TV",
@@ -8014,13 +7896,6 @@
     "tvg-id": "AELatinAmerica.us@Panregional"
   },
   {
-    "name": "AbejalesTV (720p)",
-    "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEgao1fVZ7tV_ExJErlM5JsI8Rxv5TXJSU7ZE6p-g_qSXOiRKrAjCmX650Aw1PYv6cPqML3eKDQGZ_Z5BPYpeLwwAbZay3g4mpTVBW9Xs5D9nEVPD1i9xfOKQsRCFrOJhBgRt9L9yhfLimbu7S4Ozio2tiZ5uc45lRtyS6RjMpI-Ts1n2m_THG8K19R4STns=w800",
-    "url": "https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "AbejalesTV.ve@HD"
-  },
-  {
     "name": "ADA TV",
     "logo": "https://i.postimg.cc/FRBZbrx4/ADA-TV.jpg",
     "url": "https://live-evg10.tv360.bitel.com.pe/bitel/alasdeaguilaSRT/playlist.m3u8",
@@ -8068,13 +7943,6 @@
     "url": "https://5bf8041cb3fed.streamlock.net/AlcanceTV/AlcanceTV/playlist.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "alcancetv"
-  },
-  {
-    "name": "Alt Media TV",
-    "logo": "https://i.imgur.com/YkOgWMc.png",
-    "url": "https://video.hostingcaaguazu.com:19360/altmedia/altmedia.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "AltMediaTV.py@SD"
   },
   {
     "name": "AMERICA TV",
@@ -9176,13 +9044,6 @@
     "url": "https://vod2live.univtec.com/manifest/89290956-94ab-4950-accb-a54bbd7e176f.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "MasTalk.ve@SD"
-  },
-  {
-    "name": "Maxima TV",
-    "logo": "https://i.imgur.com/HMZRVL5.jpeg",
-    "url": "https://maximatv.net/hls/stream.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "MaximaTV.ve@SD"
   },
   {
     "name": "Maxivision TV (720p)",
@@ -11852,13 +11713,6 @@
     "tvg-id": "DecimaTV.cl@SD"
   },
   {
-    "name": "Despierta TV (1080p) [Not 24/7]",
-    "logo": "https://i.imgur.com/hywjKNo.jpg",
-    "url": "https://video2.lhdserver.es/despiertatv/live.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "DespiertaTV.mx@SD"
-  },
-  {
     "name": "Diez TV Las Villas (1080p)",
     "logo": "https://i.imgur.com/QTA40lP.png",
     "url": "https://streaming.cloud.innovasur.es/mmj2/index.m3u8",
@@ -11934,13 +11788,6 @@
     "url": "http://15.204.246.24:8080/elnueveHD/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "ElNueve.ar@SD"
-  },
-  {
-    "name": "El Radar (720p)",
-    "logo": "https://cdn.m3u.cl/logo/1743_El_Radar.png",
-    "url": "https://video.ipstream.cl:3459/hybrid/play.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "ElRadar.cl@SD"
   },
   {
     "name": "El Trece Internacional Latin America",
@@ -12496,13 +12343,6 @@
     "url": "https://stmv2.voxtvhd.com.br/marsella/marsella/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "MarsellaTV.co@SD"
-  },
-  {
-    "name": "Mas Norte TV [Not 24/7]",
-    "logo": "https://i.imgur.com/NmsWlj6.jpeg",
-    "url": "https://live.arnoproducciones.com/hls/norte.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "MasNorteTV.co@SD"
   },
   {
     "name": "Mas Radio TV (1080p)",
@@ -14860,13 +14700,6 @@
     "tvg-id": "USANetworkLatinAmerica.us@Panregional"
   },
   {
-    "name": "USIL TV (1080p)",
-    "logo": "https://i.imgur.com/9OXF9EK.png",
-    "url": "https://eu1.servers10.com:8081/8162/index.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "USILTV.pe@SD"
-  },
-  {
     "name": "UTV (Chile) (720p)",
     "logo": "https://i.imgur.com/ZJNSpfZ.png",
     "url": "https://v2.tustreaming.cl/utv/index.m3u8",
@@ -14928,13 +14761,6 @@
     "url": "http://45.170.130.224:8000/play/a025/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "ViaX.cl@SD"
-  },
-  {
-    "name": "Villa Elisa Radio TV (1080p)",
-    "logo": "https://i.imgur.com/ryzCsvy.jpg",
-    "url": "https://copacogen.desdeparaguay.net/villaelisatv/villaelisatv/playlist.m3u8?admin=nacion",
-    "group-title": "GENERAL",
-    "tvg-id": "VillaElisaRadioTV.py@SD"
   },
   {
     "name": "Villa Mantero TV",
