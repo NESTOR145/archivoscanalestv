@@ -1290,14 +1290,6 @@
     "country": "DO"
   },
   {
-    "name": "QUISQUEYA TV CANAL 17",
-    "logo": "https://i.postimg.cc/VNQ2PDF0/QUISQUEYA-TV.png",
-    "url": "https://cdn.protvradiostream.com/rtvd17/ngrp:rtvd17_all/playlist.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "quisqueyatvcanal17.do@SD",
-    "country": "DO"
-  },
-  {
     "name": "R Television [Not 24/7]",
     "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3039-294x165-FFFFFF.jpg",
     "url": "https://vdopanel.jlahozconsulting.com/p/3142/hybrid/play.m3u8",
@@ -1803,14 +1795,6 @@
     "url": "https://183.giatvcdn.com/giatvplayout7/giatv-208343/playlist.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "TurismoHD.do@HD",
-    "country": "DO"
-  },
-  {
-    "name": "Turismo RDTV (720p) [Not 24/7]",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3800-294x165-FFFFFF.jpg",
-    "url": "https://5790d294af2dc.streamlock.net/yosoyturismotv/live/playlist.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "TurismoRDTV.do@HD",
     "country": "DO"
   },
   {
@@ -4174,17 +4158,6 @@
     "url": "http://181.78.211.244:8005/play/a09u/index.m3u8",
     "group-title": "NOTICIAS",
     "tvg-id": "Cablenoticias.co@SD"
-  },
-  {
-    "name": "Canal Caribe (720p)",
-    "logo": "https://i.imgur.com/CV5Rz35.png",
-    "url": "https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:CKZ3s6Wuv4gDjndG.stream/playlist.m3u8",
-    "group-title": "NOTICIAS",
-    "headers": {
-      "Referer": "https://teveo.cu/",
-      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-    },
-    "tvg-id": "CanalCaribe.cu@SD"
   },
   {
     "name": "Canal I (1080p)",
@@ -7185,13 +7158,6 @@
     "tvg-id": "EbenezerTV.hn@SD"
   },
   {
-    "name": "EBN Television WIDP (1080p)",
-    "logo": "https://i.imgur.com/4OCptwT.png",
-    "url": "https://627bb251f23c7.streamlock.net:444/EBNTELEVISION/EBNTELEVISION/playlist.m3u8",
-    "group-title": "RELIGION Y CULTURA",
-    "tvg-id": "EBNTelevision.pr@WIDP"
-  },
-  {
     "name": "Ecclesia COPE España",
     "logo": "https://graph.facebook.com/ecclesiacope/picture?width=200&height=200",
     "url": "https://cope-religion-video.flumotion.com/playlist.m3u8",
@@ -7294,13 +7260,6 @@
     "url": "https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8",
     "group-title": "RELIGION Y CULTURA",
     "tvg-id": "gospel"
-  },
-  {
-    "name": "Hamaika Telebista (1080p)",
-    "logo": "https://i.imgur.com/HR3G3Ie.png",
-    "url": "https://cdn3.wowza.com/1/RERMR282dnU5eE5Z/OHY0dVFs/hls/live/playlist.m3u8",
-    "group-title": "RELIGION Y CULTURA",
-    "tvg-id": "HamaikaTelebista.es@SD"
   },
   {
     "name": "Holvoet TV (720p) [Not 24/7]",
@@ -7954,20 +7913,6 @@
     "tvg-id": "realities"
   },
   {
-    "name": "13E (720p)",
-    "logo": "https://i.imgur.com/utI1tJV.png",
-    "url": "https://origin.dpsgo.com/ssai/event/BBp0VeP6QtOOlH8nu3bWTg/master.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "13E.cl@SD"
-  },
-  {
-    "name": "13P (720p)",
-    "logo": "https://i.imgur.com/R6D228s.png",
-    "url": "https://origin.dpsgo.com/ssai/event/p4mmBxEzSmKAxY1GusOHrw/master.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "13P.cl@SD"
-  },
-  {
     "name": "5Dias TV",
     "logo": "https://i.imgur.com/AX25tmv.png",
     "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/13.m3u8",
@@ -8274,13 +8219,6 @@
     "url": "https://617c5175c970b.streamlock.net:4444/9linklivert/smil:9linkmultibr.smil/playlist.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "Canal9Link.ar@SD"
-  },
-  {
-    "name": "Canal Chilote (720p)",
-    "logo": "https://i.imgur.com/mdYIKyt.png",
-    "url": "https://videostream.chileservidores.com:8081/chiloe2/index.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "CanalChilote.cl@SD"
   },
   {
     "name": "Canal Guapa (1080p)",
@@ -8943,13 +8881,6 @@
     "tvg-id": "islita"
   },
   {
-    "name": "JUSTICIA TV PERU",
-    "logo": "https://i.postimg.cc/xTWm1sjv/JUSTICIA-TV.jpg",
-    "url": "http://190.93.224.42/JUSTICIA-TV/index.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "justiciatv"
-  },
-  {
     "name": "KANDELA TV",
     "logo": "https://i.postimg.cc/265RbYj0/KANDELA-TV.jpg",
     "url": "https://streamtv.intervenhosting.net:3718/live/kandelamedioslive.m3u8",
@@ -9363,13 +9294,6 @@
     "tvg-id": "PlutoTVComediamadeinSpain.de@ES"
   },
   {
-    "name": "Pluto TV Comedias Romanticas",
-    "logo": "https://images.pluto.tv/channels/655b5d865812e80008843bd1/colorLogoPNG_1747044085522.png",
-    "url": "https://jmp2.uk/plu-655b5d865812e80008843bd1.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "PlutoTVComediasRomanticas.de@ES"
-  },
-  {
     "name": "Pluto TV Diseno",
     "logo": "https://images.pluto.tv/channels/64db2e0835425100080f2f5a/colorLogoPNG.png",
     "url": "https://jmp2.uk/plu-64db2e0835425100080f2f5a.m3u8",
@@ -9522,13 +9446,6 @@
     "url": "https://5caf24a595d94.streamlock.net:1937/8142/8142/playlist.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "RadioOmegaTV.hn@SD"
-  },
-  {
-    "name": "Radio Yguazu TV (480p)",
-    "logo": "https://i.imgur.com/kVi0ICm.png",
-    "url": "https://live.enhdtv.com:8081/radioiguazutv/index.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "RadioYguazuTV.ar@SD"
   },
   {
     "name": "RCG TV",
@@ -9725,13 +9642,6 @@
     "url": "https://unlimited1-us.dps.live/thema/thema.smil/playlist.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "thematv"
-  },
-  {
-    "name": "TLC Latin America (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",
-    "url": "http://38.134.250.110:8000/play/a00n/index.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "TLCLatinAmerica.us@Panregional"
   },
   {
     "name": "TMA",
@@ -12225,13 +12135,6 @@
     "tvg-id": "IVC.ve@Venezuela"
   },
   {
-    "name": "IVC Panregional (1080p)",
-    "logo": "https://i.imgur.com/HyXYR2o.png",
-    "url": "http://186.33.57.100:8000/play/a25t/index.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "IVC.ve@Panregional"
-  },
-  {
     "name": "Justicia TV (Mexico) (720p)",
     "logo": "https://i.imgur.com/zyAS1hk.png",
     "url": "https://live-scjn.ovp-vivaro.digital/ovp-origin/638a22b47746d/playlist.m3u8",
@@ -12782,13 +12685,6 @@
     "tvg-id": "OzonoTV.pe@SD"
   },
   {
-    "name": "Panche Television",
-    "logo": "https://i.imgur.com/BJVlOVA.jpeg",
-    "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "PancheTelevision.co@SD"
-  },
-  {
     "name": "Paraguay TV (1080p)",
     "logo": "https://i.imgur.com/TWnTZ3c.png",
     "url": "https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8",
@@ -12815,13 +12711,6 @@
     "url": "https://livestream.telvue.com/pacificaca1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "PCTChannel27.us@SD"
-  },
-  {
-    "name": "PI MEDIA TV (1080p)",
-    "logo": "https://pimediatv.weebly.com/uploads/1/2/8/7/12877343/published/pigran.png",
-    "url": "https://183.giatvcdn.com/ssh101/ssh101/bolivianews/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "PIMEDIATV.bo@SD"
   },
   {
     "name": "Pichilemu TV (1080p)",
@@ -14225,13 +14114,6 @@
     "url": "http://190.60.46.228:8888/play/a030/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "Trece.co@SD"
-  },
-  {
-    "name": "Trivu (1080p)",
-    "logo": "https://i.imgur.com/QrUYjOS.png",
-    "url": "http://190.93.224.42/TRIVU-TV/index.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "Trivu.pe@SD"
   },
   {
     "name": "TRT (Venezuela) (410p) [Not 24/7]",
