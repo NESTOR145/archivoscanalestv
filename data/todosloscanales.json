@@ -297,7 +297,8 @@
     "logo": "https://i.imgur.com/ybud4dI.png",
     "url": "https://streamtv.wnetwork.app/chinolatv.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "ChinolaTV.do@SD"
+    "tvg-id": "ChinolaTV.do@SD",
+    "country": "DO"
   },
   {
     "name": "BELLAVISION",
@@ -336,7 +337,8 @@
     "logo": "https://i.postimg.cc/j56tqtyt/ION-TV.jpg",
     "url": "https://edge.essastream.com/aiontelevision/playlist.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "aiontv.do@SD"
+    "tvg-id": "aiontv.do@SD",
+    "country": "DO"
   },
   {
     "name": "ALEGRE TV",
@@ -663,7 +665,8 @@
     "logo": "https://imgur.com/ccFwraQ.png",
     "url": "https://live.obitv.com.do/canal57.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "EcosCanal57.do@HD"
+    "tvg-id": "EcosCanal57.do@HD",
+    "country": "DO"
   },
   {
     "name": "EL PUERTO TV",
@@ -850,7 +853,8 @@
     "logo": "https://i.imgur.com/E7ta6g8.png",
     "url": "https://stream1.28tv.online/HilandoFinoTvcanal77/index.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "HilandoFinoTV.do@SD"
+    "tvg-id": "HilandoFinoTV.do@SD",
+    "country": "DO"
   },
   {
     "name": "HTV Live (1080p) [Not 24/7]",
@@ -1346,7 +1350,8 @@
     "logo": "https://i.imgur.com/12Z9qPw.png",
     "url": "https://live.obitv.com.do/canal27.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "RNN.do@SD"
+    "tvg-id": "RNN.do@SD",
+    "country": "DO"
   },
   {
     "name": "ROMANA TV 42",
@@ -1781,7 +1786,8 @@
     "logo": "https://latoratv69.com.do/wp-content/themes/bootscore/assets/img/logo-tora-tv.png",
     "url": "https://streamtv.wnetwork.app/latoratv.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "ToraCanal69.do@HD"
+    "tvg-id": "ToraCanal69.do@HD",
+    "country": "DO"
   },
   {
     "name": "Tour Spot TV (1280p) [Not 24/7]",
@@ -13269,13 +13275,6 @@
     "tvg-id": "RepublicaTV.py@SD"
   },
   {
-    "name": "Rial TV (720p)",
-    "logo": "https://i.imgur.com/zcwQyPI.png",
-    "url": "https://5eaccbab48461.streamlock.net:1936/8124/8124/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "RialTV.cl@SD"
-  },
-  {
     "name": "Ribera TV (576p)",
     "logo": "https://i.imgur.com/mPvSubP.png",
     "url": "https://common01.todostreaming.es/live/ribera-livestream.m3u8",
@@ -13630,13 +13629,6 @@
     "url": "https://live-evg7.tv360.bitel.com.pe/bitel/studiopasco/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "StudioPascoTV.pe@SD"
-  },
-  {
-    "name": "Sucremanta TV (1080p)",
-    "logo": "https://i.imgur.com/noN0Yhe.png",
-    "url": "https://183.giatvcdn.com/ssh101/ssh101/ok2026/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "SucremantaTV.bo@SD"
   },
   {
     "name": "Sula TV (1080p)",
