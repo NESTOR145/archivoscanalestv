@@ -14188,6 +14188,13 @@
     "tvg-id": "TicaVision.cr@SD"
   },
   {
+    "name": "TIV Television (720p)",
+    "logo": "https://i.imgur.com/gsgXGEj.png",
+    "url": "https://videohd.live:19360/8008/8008.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "TIVTelevision.ar@SD"
+  },
+  {
     "name": "TL Estrella (1080p)",
     "logo": "",
     "url": "https://edge.enhdtv.com/teleestrella/index.m3u8",
