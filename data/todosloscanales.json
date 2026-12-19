@@ -357,14 +357,6 @@
     "country": "DO"
   },
   {
-    "name": "Atabal TV (1080p) [Not 24/7]",
-    "logo": "https://imgur.com/QWR9SOH.png",
-    "url": "https://vdopanel.jlahozconsulting.com:3648/live/atabaltvlive.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "AtabalTV.do@HD",
-    "country": "DO"
-  },
-  {
     "name": "AVIVAMIENTO TV",
     "logo": "https://i.postimg.cc/Rh5jGLJD/avivamiento-tv.png",
     "url": "https://s1.abntelevision.com/avivamientoabr/stream/avivamientohd/avivamientohd/playlist.m3u8",
@@ -11089,13 +11081,6 @@
     "tvg-id": "Canal5SantaFe.ar@SD"
   },
   {
-    "name": "Canal 5 TV Chepes",
-    "logo": "https://i.imgur.com/AzEqroq.png",
-    "url": "https://videostream.shockmedia.com.ar:19360/canal5alfatvchepes/canal5alfatvchepes.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "Canal5TVChepes.ar@SD"
-  },
-  {
     "name": "Canal 5 TV Cozumel (1080p)",
     "logo": "https://i.imgur.com/0nzNMuP.jpeg",
     "url": "https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8",
@@ -11234,16 +11219,6 @@
     "url": "https://movil.ejeserver.com/live/canal8tv.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "Canal8TVPlus.co@SD"
-  },
-  {
-    "name": "Canal 8 Vision TV (1080p)",
-    "logo": "https://i.imgur.com/mKju6hk.png",
-    "url": "https://tigocloudgen.desdeparaguay.net/satelitaltv/satelitaltv/playlist.m3u8",
-    "group-title": "GENERAL",
-    "headers": {
-      "Referer": "https://www.visioncomunicaciones.com.py/"
-    },
-    "tvg-id": "Canal8VisionTV.py@SD"
   },
   {
     "name": "Canal 9 Bio-Bio Television (1080p) [Not 24/7]",
@@ -12868,13 +12843,6 @@
     "url": "https://livestream.telvue.com/pacificaca2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "PCTChannel26.us@SD"
-  },
-  {
-    "name": "PCT Channel 27 (720p)",
-    "logo": "https://i.imgur.com/b0ufMkd.png",
-    "url": "https://livestream.telvue.com/pacificaca1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "PCTChannel27.us@SD"
   },
   {
     "name": "Pichilemu TV (1080p)",
@@ -14925,13 +14893,6 @@
     "url": "http://45.170.130.224:8000/play/a025/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "ViaX.cl@SD"
-  },
-  {
-    "name": "Villa Elisa Radio TV (1080p)",
-    "logo": "https://i.imgur.com/ryzCsvy.jpg",
-    "url": "https://copacogen.desdeparaguay.net/villaelisatv/villaelisatv/playlist.m3u8?admin=nacion",
-    "group-title": "GENERAL",
-    "tvg-id": "VillaElisaRadioTV.py@SD"
   },
   {
     "name": "Villa Mantero TV",
