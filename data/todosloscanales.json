@@ -953,14 +953,6 @@
     "country": "DO"
   },
   {
-    "name": "LAGUNA TV",
-    "logo": "https://i.postimg.cc/W3n4kD4C/LAGUNA-TV.jpg",
-    "url": "https://cnn.hostlagarto.com/lagutv/playlist.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "lagunatv.do@SD",
-    "country": "DO"
-  },
-  {
     "name": "LATINA TV INTERNACIONAL",
     "logo": "https://i.postimg.cc/QxySXQBT/LATINA-TV-INT.png",
     "url": "https://5790d294af2dc.streamlock.net/latinatv/latinatv/playlist.m3u8",
@@ -4109,13 +4101,6 @@
     "tvg-id": "324.TV"
   },
   {
-    "name": "4Dmas Noticias TV (1080p) [Not 24/7]",
-    "logo": "https://i.ibb.co/1fb5BtN/unnamed.png",
-    "url": "https://rds3.desdeparaguay.net/4dmasnoticiastv/4dmasnoticiastv/playlist.m3u8",
-    "group-title": "NOTICIAS",
-    "tvg-id": "4DmasNoticiasTV.py@SD"
-  },
-  {
     "name": "A24 Paraguay (1080p)",
     "logo": "https://i.imgur.com/XWBmjBk.png",
     "url": "https://a24-live.argosworkspace.com/a24/index.m3u8",
@@ -4415,13 +4400,6 @@
     "url": "https://dai.google.com/linear/hls/event/oYQGDqEGTmGdHE_fz9oLlg/master.m3u8",
     "group-title": "NOTICIAS",
     "tvg-id": "LatinaNoticias247.pe@SD"
-  },
-  {
-    "name": "Le Monde en 24h",
-    "logo": "https://i.imgur.com/2igwi7g.png",
-    "url": "https://stream.berosat.live/hls/monde24h-tv-index/monde24h-tv-index.m3u8",
-    "group-title": "NOTICIAS",
-    "tvg-id": "LeMondeen24h.cd@SD"
   },
   {
     "name": "Lenca TV (720p) [Not 24/7]",
@@ -5688,16 +5666,6 @@
     "tvg-id": "GenialTV.cl@SD"
   },
   {
-    "name": "HEi Now (1080p)",
-    "logo": "https://i.imgur.com/oMHiGRN.png",
-    "url": "https://copacogen.desdeparaguay.net/heitv/heitv_py_alta/playlist.m3u8?admin=nacion",
-    "group-title": "MUSICA",
-    "headers": {
-      "Referer": "https://www.heinow.com.py/"
-    },
-    "tvg-id": "HEiNow.py@SD"
-  },
-  {
     "name": "HTV (720p)",
     "logo": "https://i.imgur.com/NlKFNHS.png",
     "url": "http://45.171.64.30:6060/play/a012/index.m3u8",
@@ -6372,13 +6340,6 @@
     "url": "https://vivo.solumedia.com:19360/realpolitik/realpolitik.m3u8",
     "group-title": "MUSICA",
     "tvg-id": "RadioRealpolitik.ar@SD"
-  },
-  {
-    "name": "Radio Rocafuerte TV (1080p)",
-    "logo": "https://i.imgur.com/GPoIN7H.png",
-    "url": "https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8",
-    "group-title": "MUSICA",
-    "tvg-id": "RadioRocafuerteTV.ec@SD"
   },
   {
     "name": "Radio Rumba TV (720p)",
@@ -7562,13 +7523,6 @@
     "url": "https://live.mtna.tv/hls/mtna/mtna.m3u8",
     "group-title": "RELIGION Y CULTURA",
     "tvg-id": "MTNATV.cl@SD"
-  },
-  {
-    "name": "Nandejara Ne'e TV (1080p)",
-    "logo": "https://i.imgur.com/VFxuBdL.jpg",
-    "url": "https://copacogen.desdeparaguay.net/nandejaraneetv/nandejaraneetv/playlist.m3u8?admin=tvaccion",
-    "group-title": "RELIGION Y CULTURA",
-    "tvg-id": "NandejaraNeeTV.py@SD"
   },
   {
     "name": "Nuevo Tiempo TV (1080p)",
