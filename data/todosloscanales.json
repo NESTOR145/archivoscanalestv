@@ -17,12 +17,17 @@
     "country": "DO"
   },
   {
-    "name": "TELEMICRO",
-    "logo": "https://i.postimg.cc/vZDJ07yF/Telemicro.png",
-    "url": "https://cdn4.wind.do/streams/telemicro/telemicro_1080.m3u8",
+    "name": "Telemicro (480p)",
+    "logo": "https://i.imgur.com/WhgySAk.png",
+    "url": "https://live2.telemicro.com.do/abr/live/ref-a-live-telemicrocast-1080p/playlist_dvr.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "Telemicro.do@HD",
-    "country": "DO"
+    "country": "DO",
+    "language": "es",
+    "headers": {
+      "Referer": "https://telemicro.com.do/players/5tv/index_pc.php",
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:152.0) Gecko/20100101 Firefox/152.0"
+    }
   },
   {
     "name": "Digital 15 (1080p)",
