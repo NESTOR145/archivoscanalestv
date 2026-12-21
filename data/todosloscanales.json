@@ -1311,7 +1311,8 @@
     "logo": "https://i.postimg.cc/VNQ2PDF0/QUISQUEYA-TV.png",
     "url": "https://cdn.protvradiostream.com/rtvd17/ngrp:rtvd17_all/playlist.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "quisqueyatvcanal17.do@SD"
+    "tvg-id": "quisqueyatvcanal17.do@SD",
+    "country": "DO"
   },
   {
     "name": "R Television [Not 24/7]",
@@ -9374,13 +9375,6 @@
     "tvg-id": "nextv"
   },
   {
-    "name": "NG FEDERAL",
-    "logo": "https://i.postimg.cc/qR3MrhXS/NG-FEDERAL.jpg",
-    "url": "http://www.coninfo.net:1935/tvlink/live/playlist.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "ngfederal"
-  },
-  {
     "name": "NHK World Premium (720p)",
     "logo": "https://i.imgur.com/4ESi2La.png",
     "url": "https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8",
@@ -13635,13 +13629,6 @@
     "url": "https://live.obslivestream.com/sonoondatv/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "SonoOndaTV.ec@SD"
-  },
-  {
-    "name": "Sonovision (614p)",
-    "logo": "https://i.imgur.com/W5eOKif.png",
-    "url": "https://tv.miasonovision.ec/sonovision/index.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "Sonovision.ec@SD"
   },
   {
     "name": "Soona TV",
