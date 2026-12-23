@@ -2075,7 +2075,7 @@
   {
     "name": "AMC Europe Spain (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
-    "url": "http://edge01.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8",
     "group-title": "PELICULAS Y SERIES",
     "tvg-id": "AMCEurope.uk@Spain"
   },
@@ -2142,7 +2142,7 @@
   {
     "name": "AXN (Spain) (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
-    "url": "http://edge01.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8",
     "group-title": "PELICULAS Y SERIES",
     "tvg-id": "AXN.es@SD"
   },
@@ -2205,7 +2205,7 @@
   {
     "name": "Canal Hollywood (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/HWD_logo.svg/960px-HWD_logo.svg.png",
-    "url": "http://edge01.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8",
     "group-title": "PELICULAS Y SERIES",
     "tvg-id": "CanalHollywood.es@SD"
   },
@@ -2512,7 +2512,7 @@
   {
     "name": "HBO Pop Latin America (1080p) [Geo-blocked]",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png",
-    "url": "https://cdnbarinas.tvzamora.com/hbopop/index.m3u8",
+    "url": "http://15.204.246.24:8080/HBOPOPHD/index.m3u8",
     "group-title": "PELICULAS Y SERIES",
     "tvg-id": "HBOPopLatinAmerica.us@SD",
     "headers": {
@@ -3089,7 +3089,7 @@
   {
     "name": "Sony Movies Latin America (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png",
-    "url": "https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8",
+    "url": "http://15.204.246.24:8080/SonyMoviesHD/index.m3u8",
     "group-title": "PELICULAS Y SERIES",
     "tvg-id": "SonyMoviesLatinAmerica.us@SD"
   },
@@ -3860,7 +3860,7 @@
   {
     "name": "Nickelodeon (Spain) HD (720p)",
     "logo": "https://i.imgur.com/E84jnP8.png",
-    "url": "http://edge01.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8",
     "group-title": "ANIME-INFANTIL",
     "tvg-id": "Nickelodeon.es@HD"
   },
@@ -5154,6 +5154,20 @@
     "url": "http://38.211.118.56:50002/play/a0fa/index.m3u8",
     "group-title": "DEPORTES",
     "tvg-id": "ESPN2LatinAmerica.us@Colombia"
+  },
+  {
+    "name": "ESPN 3 Latin America (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",
+    "url": "http://38.250.174.39:8199/play/a01l/index.m3u8",
+    "group-title": "DEPORTES",
+    "tvg-id": "ESPN3LatinAmerica.us@South"
+  },
+  {
+    "name": "ESPN 4 Latin America (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
+    "url": "http://38.250.174.39:8199/play/a03i/index.m3u8",
+    "group-title": "DEPORTES",
+    "tvg-id": "ESPN4LatinAmerica.us@South"
   },
   {
     "name": "ESPN 5 Latin America (1080p)",
@@ -7828,7 +7842,7 @@
   {
     "name": "ShowVen TV (720p)",
     "logo": "https://i.imgur.com/AJIN8Dc.png",
-    "url": "https://cdnbarinas.tvzamora.com/showven/index.m3u8",
+    "url": "http://200.59.191.177:8000/play/a0lf/index.m3u8",
     "group-title": "RELIGION Y CULTURA",
     "tvg-id": "ShowVenTV.ve@SD"
   },
@@ -8222,7 +8236,7 @@
   {
     "name": "Animal Planet Latin America HD (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
-    "url": "https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8",
+    "url": "http://200.50.155.180:8010/play/animal/index.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "AnimalPlanetLatinAmerica.us@HD"
   },
@@ -14381,7 +14395,7 @@
   {
     "name": "TNT Latin America Pacific (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
-    "url": "https://cdnbarinas.tvzamora.com/tnthd/index.m3u8",
+    "url": "http://38.250.174.39:8199/play/a03b/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "TNTLatinAmerica.us@Pacific"
   },
