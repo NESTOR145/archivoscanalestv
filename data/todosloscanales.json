@@ -8591,9 +8591,9 @@
   {
     "name": "COSMOS TV",
     "logo": "https://i.postimg.cc/P53M37qL/COSMOS-TV.jpg",
-    "url": "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8",
+    "url": "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8",
     "group-title": "VARIEDADES",
-    "tvg-id": "CosmosTv.ar@HD"
+    "tvg-id": "cosmos"
   },
   {
     "name": "Crimen & Historia (720p)",
@@ -10916,9 +10916,9 @@
   {
     "name": "Canal 13 (Chile) (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Canal_13_2025.svg/960px-Canal_13_2025.svg.png",
-    "url": "http://168.196.127.137:6001/play/a064/index.m3u8",
+    "url": "http://15.204.246.24:8080/Canal13HD/index.m3u8",
     "group-title": "GENERAL",
-    "tvg-id": "Canal13.gt@SD"
+    "tvg-id": "Canal13.cl@SD"
   },
   {
     "name": "Canal 13 Chiquimula (720p)",
