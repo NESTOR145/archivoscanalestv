@@ -63,12 +63,33 @@
     "country": "DO"
   },
   {
+    "name": "Telesistema 11 (1080p) [Not 24/7]",
+    "logo": "https://i.imgur.com/ZzeZKCu.png",
+    "url": "https://cdn4.wind.do/streams/telesistema/telesistema_master.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "Telesistema11.do@SD"
+  },
+  {
+    "name": "Color Vision (720p) [Geo-blocked]",
+    "logo": "https://i.imgur.com/rkgWToA.jpg",
+    "url": "https://cdn4.wind.do/streams/colorvision/colorvision_master.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "ColorVision.do@SD"
+  },
+  {
     "name": "CINEVISION 19",
     "logo": "https://i.postimg.cc/nLrz1kyS/CINEVISION-CANAL-19.jpg",
     "url": "https://5790d294af2dc.streamlock.net/tvhdlive/tvhdlive/playlist.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "cinevision19.do@SD",
     "country": "DO"
+  },
+  {
+    "name": "ALCARRIZOS TV",
+    "logo": "https://i.postimg.cc/D07ykYGk/ALCARRIZOS-TV.jpg",
+    "url": "https://5790d294af2dc.streamlock.net/alcarrizostv/alcarrizostv/playlist.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "alcarrizostv.do@SD"
   },
   {
     "name": "CONSTANZA TV",
@@ -142,6 +163,13 @@
     "group-title": "DOMINICANOS",
     "tvg-id": "naranjatv.do@SD",
     "country": "DO"
+  },
+  {
+    "name": "CENOVISION TV",
+    "logo": "https://i.postimg.cc/WbCKyxJn/CENOVISION-TV.jpg",
+    "url": "https://5790d294af2dc.streamlock.net/cenovision/cenovision/playlist.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "cenovisiontv.do@SD"
   },
   {
     "name": "ECOVISION TV",
@@ -4250,7 +4278,7 @@
   {
     "name": "Canal N (576p)",
     "logo": "https://i.imgur.com/Xytvw3J.png",
-    "url": "http://190.108.91.206:9050/play/a0bd/index.m3u8",
+    "url": "http://38.250.174.39:8199/play/a03o/index.m3u8",
     "group-title": "NOTICIAS",
     "tvg-id": "CanalN.pe@SD"
   },
@@ -5736,6 +5764,13 @@
     "tvg-id": "fmtv"
   },
   {
+    "name": "Galactica TV",
+    "logo": "https://i.imgur.com/byL1zCV.jpeg",
+    "url": "https://stream.neux.site/memfs/e3f59eec-6b93-45e1-a2ab-c82381c2a9ec.m3u8",
+    "group-title": "MUSICA",
+    "tvg-id": "GalacticaTV.pe@SD"
+  },
+  {
     "name": "GAMTV.cr (720p)",
     "logo": "https://i.ibb.co/xFCS7wM/GAMTVCR.png",
     "url": "https://v2.azulstream.com:8081/gamtv/gamtv/index.m3u8",
@@ -6858,6 +6893,12 @@
     "name": "V2Beat TV EN",
     "logo": "https://graph.facebook.com/vtwobeat/picture?width=200&height=200",
     "url": "https://abr.de1se01.v2beat.live/playlist.m3u8",
+    "group-title": "MUSICA"
+  },
+  {
+    "name": "Verbena TV España",
+    "logo": "https://pbs.twimg.com/profile_images/1463159511133442059/uVV15n4k_200x200.jpg",
+    "url": "https://streamtv2.elitecomunicacion.cloud:3144/live/verbenatvlive.m3u8",
     "group-title": "MUSICA"
   },
   {
@@ -11341,7 +11382,7 @@
   {
     "name": "Canal C del Zulia (1080p)",
     "logo": "https://i.imgur.com/ew44KOZ.png",
-    "url": "https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8",
+    "url": "https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8",
     "group-title": "GENERAL",
     "headers": {
       "Referer": "https://canalc.vercel.app"
@@ -13226,6 +13267,13 @@
     "tvg-id": "RadioUniversal.cl@SD"
   },
   {
+    "name": "Radio UP (1080p)",
+    "logo": "https://radioup.com.ar/wp-content/uploads/2025/06/logo-radioup-footer.png",
+    "url": "https://iptv.ixfo.com.ar:30443/live/RadioUpTvStreaming/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "RadioUP.ar@SD"
+  },
+  {
     "name": "Radio USACH (720p)",
     "logo": "https://static.mytuner.mobi/media/tvos_radios/997/radio-udesantiago.75310738.jpg",
     "url": "https://rusach2.janus.cl/playlist/stream.m3u8",
@@ -13908,6 +13956,13 @@
     "url": "http://45.224.97.181:9999/Teleamazonas/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "Teleamazonas.ec@Quito"
+  },
+  {
+    "name": "TeleAndes (720p)",
+    "logo": "https://i.imgur.com/0kZrwD3.png",
+    "url": "https://eu1.servers10.com:8081/teleandes/index.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "TeleAndes.co@SD"
   },
   {
     "name": "Teleangol (720p)",
