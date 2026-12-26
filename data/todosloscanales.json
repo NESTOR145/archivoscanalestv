@@ -67,14 +67,16 @@
     "logo": "https://i.imgur.com/ZzeZKCu.png",
     "url": "https://cdn4.wind.do/streams/telesistema/telesistema_master.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "Telesistema11.do@SD"
+    "tvg-id": "Telesistema11.do@SD",
+    "country": "DO"
   },
   {
     "name": "Color Vision (720p) [Geo-blocked]",
     "logo": "https://i.imgur.com/rkgWToA.jpg",
     "url": "https://cdn4.wind.do/streams/colorvision/colorvision_master.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "ColorVision.do@SD"
+    "tvg-id": "ColorVision.do@SD",
+    "country": "DO"
   },
   {
     "name": "CINEVISION 19",
@@ -89,7 +91,8 @@
     "logo": "https://i.postimg.cc/D07ykYGk/ALCARRIZOS-TV.jpg",
     "url": "https://5790d294af2dc.streamlock.net/alcarrizostv/alcarrizostv/playlist.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "alcarrizostv.do@SD"
+    "tvg-id": "alcarrizostv.do@SD",
+    "country": "DO"
   },
   {
     "name": "CONSTANZA TV",
@@ -169,7 +172,8 @@
     "logo": "https://i.postimg.cc/WbCKyxJn/CENOVISION-TV.jpg",
     "url": "https://5790d294af2dc.streamlock.net/cenovision/cenovision/playlist.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "cenovisiontv.do@SD"
+    "tvg-id": "cenovisiontv.do@SD",
+    "country": "DO"
   },
   {
     "name": "ECOVISION TV",
@@ -4503,13 +4507,6 @@
     "tvg-id": "MayaTV.hn@SD"
   },
   {
-    "name": "Mega TV (Paraguay) (1080p)",
-    "logo": "https://i.imgur.com/CaA7l86.png",
-    "url": "https://www.desde-paraguay.com/mega.m3u8",
-    "group-title": "NOTICIAS",
-    "tvg-id": "MegaTV.py@SD"
-  },
-  {
     "name": "Mercurio Noticias",
     "logo": "https://i.imgur.com/sfd87LX.png",
     "url": "https://videostream.shockmedia.com.ar/hls/mercuriotv/mercuriotv.m3u8",
@@ -5741,13 +5738,6 @@
     "url": "https://www.streaming507.net:19360/videofabulosa/videofabulosa.m3u8",
     "group-title": "MUSICA",
     "tvg-id": "FabulosaEstereo1005FM.pa@SD"
-  },
-  {
-    "name": "Farra Play (576p)",
-    "logo": "https://i.imgur.com/bXWzstH.png",
-    "url": "https://stream.farra.com.py/live/farra_low.m3u8",
-    "group-title": "MUSICA",
-    "tvg-id": "FarraPlay.py@SD"
   },
   {
     "name": "FM Plus TV (720p)",
@@ -10783,13 +10773,6 @@
     "tvg-id": "Cadena103TV.ar@SD"
   },
   {
-    "name": "California Medios TV (720p)",
-    "logo": "https://i.imgur.com/IDvpRNI.png",
-    "url": "https://s5.mexside.net:1936/medios/medios/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "CaliforniaMediosTV.mx@SD"
-  },
-  {
     "name": "CaliTV (1080p)",
     "logo": "https://i.imgur.com/2312Luq.png",
     "url": "https://tdcdigital-streams.github.io/iptv/CaliTV.m3u8",
@@ -10970,16 +10953,6 @@
     "url": "https://pantera1-100gb-cl-movistar.dps.live/tvquellon/tvquellon.smil/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "Canal2Quellon.cl@SD"
-  },
-  {
-    "name": "Canal 20 Villa Maria (1080p)",
-    "logo": "https://i.imgur.com/PaQH5JM.png",
-    "url": "https://stmvideo3.livecastv.com/canal20/canal20/playlist.m3u8",
-    "group-title": "GENERAL",
-    "headers": {
-      "Referer": "https://www.canal20villamaria.com.ar/"
-    },
-    "tvg-id": "Canal20VillaMaria.ar@SD"
   },
   {
     "name": "Canal 21 Huancayo (720p)",
@@ -13099,13 +13072,6 @@
     "tvg-id": "Quantum.sv@HD"
   },
   {
-    "name": "RA Television (720p)",
-    "logo": "https://i.imgur.com/dDg3jbh.jpeg",
-    "url": "https://183.giatvcdn.com/ssh101/ssh101/ratvbol/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "RATelevision.bo@SD"
-  },
-  {
     "name": "Radio America TV (720p)",
     "logo": "https://i.imgur.com/8DXWU8z.png",
     "url": "https://v2.tustreaming.cl/americamovil/index.m3u8",
@@ -13237,13 +13203,6 @@
     "url": "https://streaming.rtvmarbella.tv/hls/streamingweb.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "RadioTelevisionMarbella.es@SD"
-  },
-  {
-    "name": "Radio TV Mega (720p)",
-    "logo": "https://i.imgur.com/pwRhOHB.png",
-    "url": "https://183.giatvcdn.com/ssh101/ssh101/radiotvmega26/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "RadioTVMega.bo@SD"
   },
   {
     "name": "Radio TV Neuquen (720p) [Not 24/7]",
@@ -14325,13 +14284,6 @@
     "url": "https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "TicaVision.cr@SD"
-  },
-  {
-    "name": "TL Estrella (1080p)",
-    "logo": "",
-    "url": "https://edge.enhdtv.com/teleestrella/index.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "TLEstrella.bo@SD"
   },
   {
     "name": "TL+ Santa Ana (720p) [Not 24/7]",
