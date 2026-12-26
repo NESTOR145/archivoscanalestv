@@ -63,22 +63,6 @@
     "country": "DO"
   },
   {
-    "name": "TELESISTEMA 11",
-    "logo": "https://i.postimg.cc/wTdj8WJx/TELESISTEMA.jpg",
-    "url": "https://cdn4.wind.do/streams/telesistema/telesistema_master.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "Telesistema11.do@SD",
-    "country": "DO"
-  },
-  {
-    "name": "COLOR VISION 9",
-    "logo": "https://i.postimg.cc/251jSZT2/COLOR-VISION.png",
-    "url": "https://cdn4.wind.do/streams/colorvision/colorvision_master.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "ColorVision.do@SD",
-    "country": "DO"
-  },
-  {
     "name": "CINEVISION 19",
     "logo": "https://i.postimg.cc/nLrz1kyS/CINEVISION-CANAL-19.jpg",
     "url": "https://5790d294af2dc.streamlock.net/tvhdlive/tvhdlive/playlist.m3u8",
