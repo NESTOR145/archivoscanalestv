@@ -63,6 +63,20 @@
     "country": "DO"
   },
   {
+    "name": "Telesistema 11 (1080p) [Not 24/7]",
+    "logo": "https://i.imgur.com/ZzeZKCu.png",
+    "url": "https://cdn4.wind.do/streams/telesistema/telesistema_master.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "Telesistema11.do@SD"
+  },
+  {
+    "name": "Color Vision (720p) [Geo-blocked]",
+    "logo": "https://i.imgur.com/rkgWToA.jpg",
+    "url": "https://cdn4.wind.do/streams/colorvision/colorvision_master.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "ColorVision.do@SD"
+  },
+  {
     "name": "CINEVISION 19",
     "logo": "https://i.postimg.cc/nLrz1kyS/CINEVISION-CANAL-19.jpg",
     "url": "https://5790d294af2dc.streamlock.net/tvhdlive/tvhdlive/playlist.m3u8",
@@ -518,6 +532,13 @@
     "group-title": "DOMINICANOS",
     "tvg-id": "codigotv.do@SD",
     "country": "DO"
+  },
+  {
+    "name": "COLIMDO TV",
+    "logo": "https://i.postimg.cc/gkJLs8f7/COLIMDO-TV.jpg",
+    "url": "https://cnn.livestreaminggroup.info:3132/live/colimdotvlive.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "colimdotv.do@SD"
   },
   {
     "name": "Colome TV (614p) [Not 24/7]",
@@ -8444,6 +8465,13 @@
     "tvg-id": "CanelaTV.us@SD"
   },
   {
+    "name": "Canica TV (240p)",
+    "logo": "https://i.imgur.com/RuQDwTt.jpeg",
+    "url": "https://stmv4.voxtvhd.com.br/canicatv/canicatv/playlist.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "CanicaTV.co@SD"
+  },
+  {
     "name": "CARAS TV",
     "logo": "https://i.postimg.cc/sf0XBLyK/CARAS-TV.jpg",
     "url": "https://unlimited1-us.dps.live/carastv/carastv.smil/carastv/livestream0/chunks.m3u8",
@@ -10725,6 +10753,13 @@
     "url": "https://2-fss-2.streamhoster.com/pl_138/amlst:201284-1347630/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "BoricuaTV.pr@SD"
+  },
+  {
+    "name": "Bruno Masi TV (720p)",
+    "logo": "https://i.ibb.co/QFmyjZN/unnamed-1.png",
+    "url": "https://rds3.desdeparaguay.net/brunomasitv/brunomasitv/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "BrunoMasiTV.py@SD"
   },
   {
     "name": "BUM Television (720p) [Not 24/7]",
@@ -13192,6 +13227,13 @@
     "url": "https://streaming.rtvmarbella.tv/hls/streamingweb.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "RadioTelevisionMarbella.es@SD"
+  },
+  {
+    "name": "Radio TV Mega (720p)",
+    "logo": "https://i.imgur.com/pwRhOHB.png",
+    "url": "https://183.giatvcdn.com/ssh101/ssh101/radiotvmega26/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "RadioTVMega.bo@SD"
   },
   {
     "name": "Radio TV Neuquen (720p) [Not 24/7]",
