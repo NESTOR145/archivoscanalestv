@@ -31,8 +31,6 @@ https://mlb.essastream.com:8081/mun2tv/index.m3u8
 https://cnn.hostlagarto.com/telesiglo/index.m3u8
 #EXTINF:-1 tvg-id="santiagotv.do@SD" tvg-logo="https://i.postimg.cc/3JQyz0Vh/SANTIAGO-TV.png" group-title="DOMINICANOS",SANTIAGO TV
 https://edge.essastream.com/telemilenio/playlist.m3u8
-#EXTINF:-1 tvg-id="teleantillas.do@SD" tvg-logo="https://i.imgur.com/G1pJZkC.png" group-title="DOMINICANOS",TELEANTILLAS
-https://hls.tvabierta.net/hls/010.m3u8
 #EXTINF:-1 tvg-id="cdndeportes.do@SD" tvg-logo="https://i.postimg.cc/qqbHm7md/CDN-DEPORTES.jpg" group-title="DOMINICANOS",CDN DEPORTES
 https://hls.tvabierta.net/hls/036.m3u8
 #EXTINF:-1 tvg-id="antena7.do@SD" tvg-logo="https://i.postimg.cc/pXjLGr1x/ANTENA-LATINA.png" group-title="DOMINICANOS",ANTENA 7
