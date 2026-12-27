@@ -176,6 +176,13 @@
     "country": "DO"
   },
   {
+    "name": "CLARO VISION TV",
+    "logo": "https://i.postimg.cc/Yqtpm56W/CLARO-VISION-TV.jpg",
+    "url": "https://streamunoapp.com:3057/live/clarovisiontvlive.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "clarov.do@SD"
+  },
+  {
     "name": "ECOVISION TV",
     "logo": "https://i.postimg.cc/fLPjLQsq/ECOVISION-TV.png",
     "url": "https://streaming.grupomediosdelnorte.com:19360/ecovision/ecovision.m3u8",
@@ -3197,6 +3204,13 @@
     "tvg-id": "TheNewDetectives.us@LatAm"
   },
   {
+    "name": "TNT Series Latin America Mexico (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png",
+    "url": "https://streaming.onnethn.com/TNT_SERIES/index.m3u8",
+    "group-title": "PELICULAS Y SERIES",
+    "tvg-id": "TNTSeriesLatinAmerica.us@Mexico"
+  },
+  {
     "name": "TVE Star (576p)",
     "logo": "https://i.ibb.co/j98NY8Mr/starcolor.png",
     "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_576.m3u8",
@@ -5439,6 +5453,13 @@
     "tvg-id": "TNTSportsPremium.cl@ArgentinaHD"
   },
   {
+    "name": "TNT Sports Premium HD (1080p)",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "url": "https://streaming.onnethn.com/TNT_SPORTS/index.m3u8",
+    "group-title": "DEPORTES",
+    "tvg-id": "TNTSportsPremium.cl@HD"
+  },
+  {
     "name": "Top Barça",
     "logo": "https://graph.facebook.com/fcbarcelona/picture?width=200&height=200",
     "url": "https://amg17560-fcb-amg17560c2-samsung-es-9803.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg17560-fcbarcelona-topbarcaspanish-samsunges/playlist.m3u8",
@@ -5691,6 +5712,13 @@
     "logo": "https://pbs.twimg.com/profile_images/1268129322730127364/OJlQBZpS_200x200.jpg",
     "url": "https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8",
     "group-title": "MUSICA"
+  },
+  {
+    "name": "Dismar Radio TV (720p)",
+    "logo": "https://i.imgur.com/KOuxdMD.png",
+    "url": "https://rds3.desdeparaguay.net/dismartv/dismartv/playlist.m3u8",
+    "group-title": "MUSICA",
+    "tvg-id": "DismarRadioTV.py@SD"
   },
   {
     "name": "Ecua Stereo Radio TV (720p)",
@@ -7766,6 +7794,13 @@
     "tvg-id": "RaizalTV.co@SD"
   },
   {
+    "name": "RCC TV (1080p) [Not 24/7]",
+    "logo": "https://i.imgur.com/sd9iOIh.png",
+    "url": "https://copacoradios.desdeparaguay.net/rcctv/rcctv/playlist.m3u8?admin=nacion",
+    "group-title": "RELIGION Y CULTURA",
+    "tvg-id": "RCCTV.py@SD"
+  },
+  {
     "name": "Redevida Brasil PT",
     "logo": "https://graph.facebook.com/redevida/picture?width=200&height=200",
     "url": "https://d12e4o88jd8gex.cloudfront.net/out/v1/cea3de0b76ac4e82ab8ee0fd3f17ce12/index.m3u8",
@@ -8453,6 +8488,13 @@
     "url": "https://unlimited1-us.dps.live/carastv/carastv.smil/carastv/livestream0/chunks.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "caras"
+  },
+  {
+    "name": "CARITAS TV",
+    "logo": "https://i.postimg.cc/2yJyTkvY/CARITAS-TV.png",
+    "url": "https://rds3.desdeparaguay.net/caritastv/caritastv/playlist.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "caritastv"
   },
   {
     "name": "CBS en espanol",
@@ -9621,6 +9663,13 @@
     "url": "https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "Primired.ar@HD"
+  },
+  {
+    "name": "Productiva TV (720p)",
+    "logo": "https://i.imgur.com/KXHK7UP.png",
+    "url": "https://copacoradios.desdeparaguay.net/productivatv/productivatv_baja/playlist.m3u8?admin=nacion",
+    "group-title": "VARIEDADES",
+    "tvg-id": "ProductivaTV.py@SD"
   },
   {
     "name": "PROMAR TV",
@@ -13380,6 +13429,13 @@
     "tvg-id": "RegionalTVYaguaron.py@SD"
   },
   {
+    "name": "Republica TV (720p)",
+    "logo": "https://i.ibb.co/qYRw4JP/Captura.png",
+    "url": "https://rds3.desdeparaguay.net/republicatv/republicatv/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "RepublicaTV.py@SD"
+  },
+  {
     "name": "REY TV Canal 39 (720p)",
     "logo": "https://i.imgur.com/Vsa29Jx.jpeg",
     "url": "https://cloudvideo.servers10.com:8081/8064/index.m3u8",
@@ -14816,6 +14872,13 @@
     "url": "https://live-evg11.tv360.bitel.com.pe/bitel/unicentroSRT/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "UnicentroTV.pe@SD"
+  },
+  {
+    "name": "UniMas Central (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png",
+    "url": "https://streaming.onnethn.com/UNIMAS/index.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "UniMas.us@Central"
   },
   {
     "name": "UniMas KFTR-DT (1080p) [Geo-blocked]",
