@@ -180,7 +180,8 @@
     "logo": "https://i.postimg.cc/Yqtpm56W/CLARO-VISION-TV.jpg",
     "url": "https://streamunoapp.com:3057/live/clarovisiontvlive.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "clarov.do@SD"
+    "tvg-id": "clarov.do@SD",
+    "country": "DO"
   },
   {
     "name": "ECOVISION TV",
@@ -1801,14 +1802,6 @@
     "url": "https://183.giatvcdn.com/ssh101/ssh101/tvcotui/playlist.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "TVCotuiCanal31.do@SD",
-    "country": "DO"
-  },
-  {
-    "name": "TV EXITOS",
-    "logo": "https://i.postimg.cc/Jz7yHpT7/TV-EXITOS.jpg",
-    "url": "https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "tvexitos.do@SD",
     "country": "DO"
   },
   {
@@ -9966,13 +9959,6 @@
     "tvg-id": "tvcosmos"
   },
   {
-    "name": "TV DOBLE C",
-    "logo": "https://i.postimg.cc/vmdCvwF1/TV-DOBLE-C.jpg",
-    "url": "https://cdn.streamhispanatv.net:3080/live/tvdobleclive.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "doblectv"
-  },
-  {
     "name": "TV FLORENCIA",
     "logo": "https://i.postimg.cc/sX3P1s5k/TV-FLORENCIA.jpg",
     "url": "https://cdn.streamhispanatv.net:3819/live/tvflorecialive.m3u8",
@@ -12176,13 +12162,6 @@
     "tvg-id": "FAPTV.bo@SD"
   },
   {
-    "name": "Folcloreando TV",
-    "logo": "https://folcloreando.com/wp-content/uploads/elementor/thumbs/logo-qvcz16ulfxe7qqvftihvlcoku8l2hux59qcndiy3qo.png",
-    "url": "https://stmvideo6.livecastv.com/radioactivasanjuan/radioactivasanjuan/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "FolcloreandoTV.ar@SD"
-  },
-  {
     "name": "Frecuencia 7 TV (720p)",
     "logo": "https://i.imgur.com/ZhwmWXD.png",
     "url": "https://v2.tustreaming.cl/frecuencia7/index.m3u8",
@@ -12289,13 +12268,6 @@
     "url": "https://5cf4a2c2512a2.streamlock.net/8176/8176/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "GuatusoTV.cr@SD"
-  },
-  {
-    "name": "Guayape TV",
-    "logo": "https://i.imgur.com/cteBdAJ.jpg",
-    "url": "https://tv.bitstreaming.net:8443/live/guayapetv.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "GuayapeTV.hn@SD"
   },
   {
     "name": "Hechos Ecuador (1080p) [Not 24/7]",
@@ -14312,13 +14284,6 @@
     "url": "https://k20.usastreams.com:8081/tenerifeplus/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "TenerifePlusTV.es@Main"
-  },
-  {
-    "name": "Teve Empresa (720p)",
-    "logo": "https://img-evg3.tv360.bitel.com.pe/peru-image/2026/04/07/02/1775503150878/c34840061c94_480_270.png",
-    "url": "https://live-evg8.tv360.bitel.com.pe/bitel/tvempresaSRT/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "TeveEmpresa.pe@SD"
   },
   {
     "name": "Tevesur (720p)",
