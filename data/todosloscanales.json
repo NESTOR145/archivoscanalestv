@@ -67,14 +67,16 @@
     "logo": "https://i.imgur.com/ZzeZKCu.png",
     "url": "https://cdn4.wind.do/streams/telesistema/telesistema_master.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "Telesistema11.do@SD"
+    "tvg-id": "Telesistema11.do@SD",
+    "country": "DO"
   },
   {
     "name": "Color Vision (720p) [Geo-blocked]",
     "logo": "https://i.imgur.com/rkgWToA.jpg",
     "url": "https://cdn4.wind.do/streams/colorvision/colorvision_master.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "ColorVision.do@SD"
+    "tvg-id": "ColorVision.do@SD",
+    "country": "DO"
   },
   {
     "name": "CINEVISION 19",
@@ -478,14 +480,6 @@
     "country": "DO"
   },
   {
-    "name": "CIBAEÑA TV",
-    "logo": "https://i.postimg.cc/NfrSdHBc/CIBAE-A-TV.png",
-    "url": "https://streamunoapp.com:3958/live/cibaenatvlive.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "cibaenatv.do@SD",
-    "country": "DO"
-  },
-  {
     "name": "CIELO TV",
     "logo": "https://i.postimg.cc/4dfbLs2J/CIELO-TV.jpg",
     "url": "https://streaming.servervideo.net:1936/cielotv/cielotv/playlist.m3u8",
@@ -538,7 +532,8 @@
     "logo": "https://i.postimg.cc/gkJLs8f7/COLIMDO-TV.jpg",
     "url": "https://cnn.livestreaminggroup.info:3132/live/colimdotvlive.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "colimdotv.do@SD"
+    "tvg-id": "colimdotv.do@SD",
+    "country": "DO"
   },
   {
     "name": "Colome TV (614p) [Not 24/7]",
@@ -1347,14 +1342,6 @@
     "url": "https://host.streamingnation.live/p/3345/hybrid/play.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "santacruztv.do@SD",
-    "country": "DO"
-  },
-  {
-    "name": "Senales TV",
-    "logo": "https://i.imgur.com/7Zr79F2.png",
-    "url": "https://live.dionelysterrero.com/senalestv/stream.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "SenalesTV.do@SD",
     "country": "DO"
   },
   {
@@ -3437,13 +3424,6 @@
     "tvg-id": "CanalInfantil.us@SD"
   },
   {
-    "name": "Canal IPe (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Logo_Canal_IPe_2024.png/960px-Logo_Canal_IPe_2024.png",
-    "url": "http://187.102.210.46/IPE/index.m3u8",
-    "group-title": "ANIME-INFANTIL",
-    "tvg-id": "CanalIPe.pe@SD"
-  },
-  {
     "name": "CARTOON CLASSICS",
     "logo": "https://i.postimg.cc/yNQtyQnr/RETRO-CARTOONS.png",
     "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d5543c06-5122-49a7-9662-32187f48aa2c/manifest.m3u8",
@@ -4629,13 +4609,6 @@
     "tvg-id": "puranoticias"
   },
   {
-    "name": "Qosqo Times (720p)",
-    "logo": "https://i.imgur.com/oWJauwQ.png",
-    "url": "https://live-evg5.tv360.bitel.com.pe/bitel/qosqo/playlist.m3u8",
-    "group-title": "NOTICIAS",
-    "tvg-id": "QosqoTimes.pe@SD"
-  },
-  {
     "name": "Quantica TV",
     "logo": "https://i.imgur.com/6f8EYC2.jpeg",
     "url": "https://videostream.shockmedia.com.ar:19360/quanticatv/quanticatv.m3u8",
@@ -4711,13 +4684,6 @@
     "url": "https://reflect-communitytv.cablecast.tv/live-5/live/stream-3/live.m3u8",
     "group-title": "NOTICIAS",
     "tvg-id": "SCCurrents.us@SD"
-  },
-  {
-    "name": "Suceso TV (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/BwRNes1.png",
-    "url": "https://live.enhdtv.com:8081/8060/index.m3u8",
-    "group-title": "NOTICIAS",
-    "tvg-id": "SucesoTV.py@SD"
   },
   {
     "name": "T-VINET",
@@ -6334,13 +6300,6 @@
     "logo": "https://graph.facebook.com/RadioCapitalfm/picture?width=200&height=200",
     "url": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S35394734/Z6U2wGoDYANk/playlist.m3u8",
     "group-title": "MUSICA"
-  },
-  {
-    "name": "Radio Clasica TV (720p)",
-    "logo": "https://radioclasicapotosi.com/players/nexoplayer/assets/logo.png",
-    "url": "https://ares.disfrutaenlared.com:1936/clasica/clasica/playlist.m3u8",
-    "group-title": "MUSICA",
-    "tvg-id": "RadioClasicaTV.bo@SD"
   },
   {
     "name": "Radio Colmenar 92.5 FM",
@@ -11059,13 +11018,6 @@
     "tvg-id": "Canal3LaPampa.ar@SD"
   },
   {
-    "name": "Canal 3 Las Heras (720p)",
-    "logo": "https://i.imgur.com/bd2afET.png",
-    "url": "https://stream.arcast.com.ar/canal3/canal3/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "Canal3LasHeras.ar@SD"
-  },
-  {
     "name": "Canal 3 Pinamar",
     "logo": "https://i.imgur.com/IABFaH1.png",
     "url": "http://intelincloud01.com.ar/hls/cn3/index.m3u8",
@@ -14087,13 +14039,6 @@
     "tvg-id": "TelemadridINT.es@SD"
   },
   {
-    "name": "Telemar (720p)",
-    "logo": "https://i.imgur.com/0vX9oJF.png",
-    "url": "https://cloudpro.servidoresdestream.com:8081/8020/index.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "Telemar.ec@SD"
-  },
-  {
     "name": "Telemas (1080p)",
     "logo": "https://i.imgur.com/eORs1yt.jpg",
     "url": "https://s.emisoras.tv:8081/telemas/index.m3u8",
@@ -14294,13 +14239,6 @@
     "url": "https://k20.usastreams.com:8081/tenerifeplus/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "TenerifePlusTV.es@Main"
-  },
-  {
-    "name": "Tevesur (720p)",
-    "logo": "https://i.imgur.com/LcZ2Hhd.jpeg",
-    "url": "https://live-evg11.tv360.bitel.com.pe/bitel/tevesurSRT/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "Tevesur.pe@SD"
   },
   {
     "name": "The Monterey Channel (720p)",
