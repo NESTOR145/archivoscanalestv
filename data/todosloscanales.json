@@ -272,14 +272,6 @@
     "country": "DO"
   },
   {
-    "name": "DIGITAL 809",
-    "logo": "https://i.imgur.com/NKdV8b1.png",
-    "url": "https://stream.inliveserver.com:19360/8146/8146.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "digital809.do@SD",
-    "country": "DO"
-  },
-  {
     "name": "Chinola TV (1080p) [Not 24/7]",
     "logo": "https://i.imgur.com/ybud4dI.png",
     "url": "https://streamtv.wnetwork.app/chinolatv.m3u8",
@@ -541,14 +533,6 @@
     "url": "https://edge.essastream.com/codigotv/index.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "codigotv.do@SD",
-    "country": "DO"
-  },
-  {
-    "name": "COLIMDO TV",
-    "logo": "https://i.postimg.cc/gkJLs8f7/COLIMDO-TV.jpg",
-    "url": "https://cnn.livestreaminggroup.info:3132/live/colimdotvlive.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "colimdotv.do@SD",
     "country": "DO"
   },
   {
