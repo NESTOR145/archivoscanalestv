@@ -3394,7 +3394,7 @@
   {
     "name": "BabyFirst Spanish (1080p)",
     "logo": "https://i.imgur.com/WxLHBwu.png",
-    "url": "http://168.196.127.137:6001/play/a06j/index.m3u8",
+    "url": "http://186.33.57.100:8000/play/a1i2/index.m3u8",
     "group-title": "ANIME-INFANTIL",
     "tvg-id": "BabyFirst.us@Spanish"
   },
@@ -12611,7 +12611,7 @@
   {
     "name": "MC (1080p)",
     "logo": "https://i.imgur.com/TAjbaml.png",
-    "url": "http://168.196.127.137:6001/play/a070/index.m3u8",
+    "url": "http://45.5.118.152:8000/play/a03r/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "MC.mx@SD"
   },
