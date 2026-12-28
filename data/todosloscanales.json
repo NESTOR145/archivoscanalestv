@@ -484,7 +484,8 @@
     "logo": "https://i.postimg.cc/NfrSdHBc/CIBAE-A-TV.png",
     "url": "https://streamunoapp.com:3958/live/cibaenatvlive.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "cibaenatv.do@SD"
+    "tvg-id": "cibaenatv.do@SD",
+    "country": "DO"
   },
   {
     "name": "CIELO TV",
@@ -916,14 +917,6 @@
     "url": "https://live.lavozdemaria.com:3436/live/lavozdemarialive.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "lavozdemaria.do@SD",
-    "country": "DO"
-  },
-  {
-    "name": "LA VOZ SIN SENSURA TV",
-    "logo": "https://i.postimg.cc/pXm3qHrm/LA-VOZ-SIN-SENSURA-TV.jpg",
-    "url": "https://cdnfox.hostlagarto.com/lavozsincensuratv/index.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "lavozsinsensuratv.do@SD",
     "country": "DO"
   },
   {
@@ -8351,13 +8344,6 @@
     "tvg-id": "Canal56.es@SD"
   },
   {
-    "name": "CANAL 7 JUJUY",
-    "logo": "https://i.postimg.cc/vZ8pzrdB/CANAL-7-JUJUY.jpg",
-    "url": "https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "jujuy"
-  },
-  {
     "name": "CANAL 7 SALTA",
     "logo": "https://i.postimg.cc/TPFFfB5L/CANAL-7-SALTA.jpg",
     "url": "https://vivo.solumedia.com:19360/cooperativa/cooperativa.m3u8",
@@ -12370,13 +12356,6 @@
     "url": "https://live-scjn.ovp-vivaro.digital/ovp-origin/638a22b47746d/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "JusticiaTV.mx@SD"
-  },
-  {
-    "name": "Kalu TV (1080p)",
-    "logo": "https://i.imgur.com/MO4w3OT.jpeg",
-    "url": "https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "KaluTV.co@SD"
   },
   {
     "name": "La 1 (1080p) [Geo-blocked]",
