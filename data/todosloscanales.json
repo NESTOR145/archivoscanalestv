@@ -260,7 +260,8 @@
     "logo": "https://i.postimg.cc/QMT5h950/MASTER-TV.png",
     "url": "https://vdopanel.jlahozconsulting.com:3769/live/santodomingolive.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "tlsd.do@SD"
+    "tvg-id": "tlsd.do@SD",
+    "country": "DO"
   },
   {
     "name": "READY HD",
@@ -1792,7 +1793,8 @@
     "logo": "https://i.postimg.cc/Jz7yHpT7/TV-EXITOS.jpg",
     "url": "https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "tvexitos.do@SD"
+    "tvg-id": "tvexitos.do@SD",
+    "country": "DO"
   },
   {
     "name": "TV HISPANIC",
@@ -9816,13 +9818,6 @@
     "tvg-id": "soltv"
   },
   {
-    "name": "SOMOS TV",
-    "logo": "https://i.postimg.cc/nLB3vgdF/SOMOS-TV.png",
-    "url": "https://vcp3.myplaytv.com/somostv/somostv/chunklist_w2076538066.m3u8?WebM3UCL",
-    "group-title": "VARIEDADES",
-    "tvg-id": "somostv"
-  },
-  {
     "name": "STAR RADIO SHOW TV (1080p)",
     "logo": "https://cbox.im/i/kE0Bz.png",
     "url": "https://novacasthd.com/hls/straradioshowtv/index.m3u8",
@@ -13539,13 +13534,6 @@
     "url": "http://186.33.57.100:8000/play/a19l/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "RTS.ec@SD"
-  },
-  {
-    "name": "RTV (Ecuador) (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/DzxGHRZ.png",
-    "url": "https://sv72.ecuaradiotv.net/rtvhd/live/manifest.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "RTV.ec@SD"
   },
   {
     "name": "RTV Canal 57 (720p)",
