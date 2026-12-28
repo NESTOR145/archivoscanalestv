@@ -480,6 +480,13 @@
     "country": "DO"
   },
   {
+    "name": "CIBAEÑA TV",
+    "logo": "https://i.postimg.cc/NfrSdHBc/CIBAE-A-TV.png",
+    "url": "https://streamunoapp.com:3958/live/cibaenatvlive.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "cibaenatv.do@SD"
+  },
+  {
     "name": "CIELO TV",
     "logo": "https://i.postimg.cc/4dfbLs2J/CIELO-TV.jpg",
     "url": "https://streaming.servervideo.net:1936/cielotv/cielotv/playlist.m3u8",
@@ -1155,9 +1162,9 @@
   {
     "name": "ONDA TV",
     "logo": "https://i.postimg.cc/dVvqX7Cn/ONDA-TV.png",
-    "url": "https://v4.tustreaming.cl:2020/hls/ondatv/ondatv.m3u8",
+    "url": "https://cnn.hostlagarto.com/ondatv/index.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "OndaTV.pe@SD",
+    "tvg-id": "ondatv.do@SD",
     "country": "DO"
   },
   {
@@ -3608,7 +3615,7 @@
   {
     "name": "Disney Junior (United States) (720p) [Not 24/7]",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/960px-2024_Disney_Jr._Logo.svg.png",
-    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/disney_junior/index.m3u8",
+    "url": "http://85.237.89.70:9590/uk-s/Disney-Junior-HD/index.m3u8",
     "group-title": "ANIME-INFANTIL",
     "tvg-id": "DisneyJunior.us@East"
   },
@@ -3622,7 +3629,7 @@
   {
     "name": "Disney XD (United States) (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png",
-    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8",
+    "url": "http://85.237.89.70:9590/uk-s/Disney-XD/index.m3u8",
     "group-title": "ANIME-INFANTIL",
     "tvg-id": "DisneyXD.us@East"
   },
@@ -4607,6 +4614,13 @@
     "url": "https://pnt.janusmedia.tv/hls/pnt.m3u8",
     "group-title": "NOTICIAS",
     "tvg-id": "puranoticias"
+  },
+  {
+    "name": "Qosqo Times (720p)",
+    "logo": "https://i.imgur.com/oWJauwQ.png",
+    "url": "https://live-evg5.tv360.bitel.com.pe/bitel/qosqo/playlist.m3u8",
+    "group-title": "NOTICIAS",
+    "tvg-id": "QosqoTimes.pe@SD"
   },
   {
     "name": "Quantica TV",
@@ -7303,6 +7317,13 @@
     "tvg-id": "EbenezerTV.hn@SD"
   },
   {
+    "name": "EBN Television WIDP (1080p)",
+    "logo": "https://i.imgur.com/4OCptwT.png",
+    "url": "https://627bb251f23c7.streamlock.net:444/EBNTELEVISION/EBNTELEVISION/playlist.m3u8",
+    "group-title": "RELIGION Y CULTURA",
+    "tvg-id": "EBNTelevision.pr@WIDP"
+  },
+  {
     "name": "Ecclesia COPE España",
     "logo": "https://graph.facebook.com/ecclesiacope/picture?width=200&height=200",
     "url": "https://cope-religion-video.flumotion.com/playlist.m3u8",
@@ -9914,6 +9935,13 @@
     "tvg-id": "tvcosmos"
   },
   {
+    "name": "TV DOBLE C",
+    "logo": "https://i.postimg.cc/vmdCvwF1/TV-DOBLE-C.jpg",
+    "url": "https://cdn.streamhispanatv.net:3080/live/tvdobleclive.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "doblectv"
+  },
+  {
     "name": "TV FLORENCIA",
     "logo": "https://i.postimg.cc/sX3P1s5k/TV-FLORENCIA.jpg",
     "url": "https://cdn.streamhispanatv.net:3819/live/tvflorecialive.m3u8",
@@ -10014,9 +10042,9 @@
   {
     "name": "UNITEL",
     "logo": "https://i.postimg.cc/DwPWcRGP/UNITEL-TV.jpg",
-    "url": "https://play.agenciastreaming.com:8081/uniteltv/index.m3u8",
+    "url": "http://190.181.61.93:8000/play/1909/index.m3u8",
     "group-title": "VARIEDADES",
-    "tvg-id": "unitel"
+    "tvg-id": "Unitel.bo@SantaCruz"
   },
   {
     "name": "UNIVERS TV",
@@ -10569,9 +10597,9 @@
   {
     "name": "ATV (Peru) (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/ATV_Peru_2025.svg/1920px-ATV_Peru_2025.svg.png",
-    "url": "http://38.250.174.39:8199/play/a03x/index.m3u8",
+    "url": "http://190.93.224.42/ATV-PLUS/index.m3u8",
     "group-title": "GENERAL",
-    "tvg-id": "ATV.pe@SD"
+    "tvg-id": "ATVPlus.pe@SD"
   },
   {
     "name": "ATV Colombia",
