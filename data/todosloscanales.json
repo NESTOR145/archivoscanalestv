@@ -10,9 +10,9 @@
   {
     "name": "Telemicro (1080p)",
     "logo": "https://i.imgur.com/WhgySAk.png",
-    "url": "https://live2.telemicro.com.do/abr/live/ref-a-live-telemicrocast-1080p/playlist_dvr.m3u8",
+    "url": "https://cdn4.wind.do/streams/telemicro/telemicro_1080.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "Telemicro.do@HD",
+    "tvg-id": "telemicro.do@HD",
     "country": "DO",
     "language": "es",
     "headers": {
@@ -2209,6 +2209,13 @@
     "tvg-id": "friki"
   },
   {
+    "name": "Cine Mexicano (720p)",
+    "logo": "https://i.imgur.com/qHtOVRO.png",
+    "url": "https://streaming.onnethn.com/CINE_MEXICANO/playlist.m3u8",
+    "group-title": "PELICULAS Y SERIES",
+    "tvg-id": "CineMexicano.mx@SD"
+  },
+  {
     "name": "Cine Premiere",
     "logo": "https://i.imgur.com/PdhWTO6.png",
     "url": "https://jmp2.uk/plu-5cf968040ab7d8f181e6a68b.m3u8",
@@ -3161,6 +3168,13 @@
     "url": "http://45.171.64.30:2000/play/a04o/index.m3u8",
     "group-title": "PELICULAS Y SERIES",
     "tvg-id": "StudioUniversalLatinAmerica.us@Colombia"
+  },
+  {
+    "name": "Studio Universal Latin America Mexico (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png",
+    "url": "https://streaming.onnethn.com/STUDIO_UNIVERSAL_HD/playlist.m3u8",
+    "group-title": "PELICULAS Y SERIES",
+    "tvg-id": "StudioUniversalLatinAmerica.us@Mexico"
   },
   {
     "name": "Studio Universal Latin America South",
@@ -9820,6 +9834,13 @@
     "tvg-id": "soltv"
   },
   {
+    "name": "SOMOS TV",
+    "logo": "https://i.postimg.cc/nLB3vgdF/SOMOS-TV.png",
+    "url": "https://vcp3.myplaytv.com/somostv/somostv/chunklist_w2076538066.m3u8?WebM3UCL",
+    "group-title": "VARIEDADES",
+    "tvg-id": "somostv"
+  },
+  {
     "name": "STAR RADIO SHOW TV (1080p)",
     "logo": "https://cbox.im/i/kE0Bz.png",
     "url": "https://novacasthd.com/hls/straradioshowtv/index.m3u8",
@@ -12016,6 +12037,13 @@
     "tvg-id": "DecimaTV.cl@SD"
   },
   {
+    "name": "Despierta TV (1080p) [Not 24/7]",
+    "logo": "https://i.imgur.com/hywjKNo.jpg",
+    "url": "https://video2.lhdserver.es/despiertatv/live.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "DespiertaTV.mx@SD"
+  },
+  {
     "name": "Diez TV Las Villas (1080p)",
     "logo": "https://i.imgur.com/QTA40lP.png",
     "url": "https://streaming.cloud.innovasur.es/mmj2/index.m3u8",
@@ -12049,6 +12077,13 @@
     "url": "https://live-evg7.tv360.bitel.com.pe/bitel/sabormixtvSRT/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "DTV.pe@SD"
+  },
+  {
+    "name": "Eclipse TV (720p)",
+    "logo": "https://i.imgur.com/GiDD8xG.jpg",
+    "url": "https://vdo6.instainternet.com:3272/live/jobetalborezlive.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "EclipseTV.mx@SD"
   },
   {
     "name": "Eco TV (1080p)",
@@ -12447,6 +12482,13 @@
     "url": "https://live-scjn.ovp-vivaro.digital/ovp-origin/638a22b47746d/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "JusticiaTV.mx@SD"
+  },
+  {
+    "name": "Kalu TV (1080p)",
+    "logo": "https://i.imgur.com/MO4w3OT.jpeg",
+    "url": "https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "KaluTV.co@SD"
   },
   {
     "name": "La 1 (1080p) [Geo-blocked]",
