@@ -840,6 +840,13 @@
     "country": "DO"
   },
   {
+    "name": "HIGUEY DIGITAL",
+    "logo": "https://i.postimg.cc/3wRxjgBk/HIGUEY-DIGITAL.jpg",
+    "url": "https://host.streamingnation.live/p/3467/live/tvhigueylive.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "higueydigital.do@SD"
+  },
+  {
     "name": "Hilando Fino TV (1080p)",
     "logo": "https://i.imgur.com/E7ta6g8.png",
     "url": "https://stream1.28tv.online/HilandoFinoTvcanal77/index.m3u8",
@@ -8498,6 +8505,13 @@
     "tvg-id": "CanicaTV.co@SD"
   },
   {
+    "name": "CARAS TV",
+    "logo": "https://i.postimg.cc/sf0XBLyK/CARAS-TV.jpg",
+    "url": "https://unlimited1-us.dps.live/carastv/carastv.smil/carastv/livestream0/chunks.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "caras"
+  },
+  {
     "name": "CARITAS TV",
     "logo": "https://i.postimg.cc/2yJyTkvY/CARITAS-TV.png",
     "url": "https://rds3.desdeparaguay.net/caritastv/caritastv/playlist.m3u8",
@@ -9930,6 +9944,13 @@
     "url": "https://unlimited1-us.dps.live/thema/thema.smil/playlist.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "thematv"
+  },
+  {
+    "name": "TLC Latin America (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",
+    "url": "http://38.134.250.110:8000/play/a00n/index.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "TLCLatinAmerica.us@Panregional"
   },
   {
     "name": "TLC Latin America Mexico (720p)",
@@ -12379,6 +12400,13 @@
     "tvg-id": "IcrtvColima.mx@SD"
   },
   {
+    "name": "Imas TV Ciudad Real (1080p) [Not 24/7]",
+    "logo": "https://i.imgur.com/a9hgTmM.png",
+    "url": "https://secure3.todostreaming.es/live/imastv-livestream.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "ImasTVCiudadReal.es@SD"
+  },
+  {
     "name": "Imperial Television (720p)",
     "logo": "https://i.imgur.com/eYXqkyN.png",
     "url": "https://live-evg5.tv360.bitel.com.pe/bitel/imperialSRT/playlist.m3u8",
@@ -14386,6 +14414,13 @@
     "url": "https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "TicaVision.cr@SD"
+  },
+  {
+    "name": "TIV Television (720p)",
+    "logo": "https://i.imgur.com/gsgXGEj.png",
+    "url": "https://videohd.live:19360/8008/8008.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "TIVTelevision.ar@SD"
   },
   {
     "name": "TL Estrella (1080p)",
