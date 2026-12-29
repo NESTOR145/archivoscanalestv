@@ -324,7 +324,8 @@
     "logo": "https://i.postimg.cc/j56tqtyt/ION-TV.jpg",
     "url": "https://edge.essastream.com/aiontelevision/playlist.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "aiontv.do@SD"
+    "tvg-id": "aiontv.do@SD",
+    "country": "DO"
   },
   {
     "name": "ALEGRE TV",
@@ -371,7 +372,8 @@
     "logo": "",
     "url": "https://cloud5.livescast.com:19360/bebetotv/bebetotv.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "BebetoTV.do@SD"
+    "tvg-id": "BebetoTV.do@SD",
+    "country": "DO"
   },
   {
     "name": "BOCA CHICA TV",
@@ -4485,13 +4487,6 @@
     "tvg-id": "LatinaNoticias247.pe@SD"
   },
   {
-    "name": "Le Monde en 24h",
-    "logo": "https://i.imgur.com/2igwi7g.png",
-    "url": "https://stream.berosat.live/hls/monde24h-tv-index/monde24h-tv-index.m3u8",
-    "group-title": "NOTICIAS",
-    "tvg-id": "LeMondeen24h.cd@SD"
-  },
-  {
     "name": "Lenca TV (720p) [Not 24/7]",
     "logo": "https://i.imgur.com/fc5IHSy.png",
     "url": "https://lencatelevision.com/hls/stream.m3u8",
@@ -8503,13 +8498,6 @@
     "tvg-id": "CanicaTV.co@SD"
   },
   {
-    "name": "CARAS TV",
-    "logo": "https://i.postimg.cc/sf0XBLyK/CARAS-TV.jpg",
-    "url": "https://unlimited1-us.dps.live/carastv/carastv.smil/carastv/livestream0/chunks.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "caras"
-  },
-  {
     "name": "CARITAS TV",
     "logo": "https://i.postimg.cc/2yJyTkvY/CARITAS-TV.png",
     "url": "https://rds3.desdeparaguay.net/caritastv/caritastv/playlist.m3u8",
@@ -10567,13 +10555,6 @@
     "url": "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "AntenaSUR.pe@SD"
-  },
-  {
-    "name": "Antena TV (1080p)",
-    "logo": "https://i.imgur.com/1sAgSME.png",
-    "url": "https://5ca9af4645e15.streamlock.net/grd/videogrd/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "AntenaTV.mx@SD"
   },
   {
     "name": "Antena Uno Radiovideo (360p)",
