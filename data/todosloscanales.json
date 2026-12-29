@@ -320,6 +320,13 @@
     "country": "DO"
   },
   {
+    "name": "AION TV",
+    "logo": "https://i.postimg.cc/j56tqtyt/ION-TV.jpg",
+    "url": "https://edge.essastream.com/aiontelevision/playlist.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "aiontv.do@SD"
+  },
+  {
     "name": "ALEGRE TV",
     "logo": "https://i.postimg.cc/26W9PTcM/ALEGRE-TV.png",
     "url": "https://streamunoapp.com:3149/live/alegretvlive.m3u8",
@@ -346,9 +353,9 @@
   {
     "name": "AVIVAMIENTO TV",
     "logo": "https://i.postimg.cc/Rh5jGLJD/avivamiento-tv.png",
-    "url": "https://s1.abntelevision.com/avivamientoabr/stream/avivamientohd/avivamientohd/playlist.m3u8",
+    "url": "https://stream1.28tv.online/Avivamientotv/index.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "AvivamientoTV.co@SD",
+    "tvg-id": "avivamientotv.do@SD",
     "country": "DO"
   },
   {
@@ -358,6 +365,13 @@
     "group-title": "DOMINICANOS",
     "tvg-id": "bajotechotv.do@SD",
     "country": "DO"
+  },
+  {
+    "name": "Bebeto TV (1080p)",
+    "logo": "",
+    "url": "https://cloud5.livescast.com:19360/bebetotv/bebetotv.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "BebetoTV.do@SD"
   },
   {
     "name": "BOCA CHICA TV",
@@ -3575,7 +3589,7 @@
   {
     "name": "Disney Channel Latin America (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
-    "url": "http://45.185.163.75:8000/play/a02j/index.m3u8",
+    "url": "http://38.250.174.39:8199/play/a03h/index.m3u8",
     "group-title": "ANIME-INFANTIL",
     "tvg-id": "DisneyChannelLatinAmerica.ar@Panregional"
   },
@@ -9993,6 +10007,13 @@
     "tvg-id": "TVMaya.gt@SD"
   },
   {
+    "name": "TV OFF (1080p)",
+    "logo": "https://i.imgur.com/vBe1GgI.png",
+    "url": "https://edge.enhdtv.com/tvoff/index.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "TVOFF.bo@SD"
+  },
+  {
     "name": "TV PERUANISIMA",
     "logo": "https://i.postimg.cc/Y9M0xK7X/TV-PERUANISIMA.jpg",
     "url": "https://k20.usastreams.com:8081/tvperuanisima/index.m3u8",
@@ -11233,6 +11254,13 @@
     "tvg-id": "Canal5SantaFe.ar@SD"
   },
   {
+    "name": "Canal 5 TV Chepes",
+    "logo": "https://i.imgur.com/AzEqroq.png",
+    "url": "https://videostream.shockmedia.com.ar:19360/canal5alfatvchepes/canal5alfatvchepes.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "Canal5TVChepes.ar@SD"
+  },
+  {
     "name": "Canal 5 TV Cozumel (1080p)",
     "logo": "https://i.imgur.com/0nzNMuP.jpeg",
     "url": "https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8",
@@ -12197,6 +12225,13 @@
     "url": "https://edge.enhdtv.com/faptv/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "FAPTV.bo@SD"
+  },
+  {
+    "name": "Folcloreando TV",
+    "logo": "https://folcloreando.com/wp-content/uploads/elementor/thumbs/logo-qvcz16ulfxe7qqvftihvlcoku8l2hux59qcndiy3qo.png",
+    "url": "https://stmvideo6.livecastv.com/radioactivasanjuan/radioactivasanjuan/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "FolcloreandoTV.ar@SD"
   },
   {
     "name": "Frecuencia 7 TV (720p)",
@@ -13347,6 +13382,13 @@
     "tvg-id": "RASDTV.eh@SD"
   },
   {
+    "name": "RB TV (1080p)",
+    "logo": "https://i.imgur.com/EMFAFX0.png",
+    "url": "https://video.hostingcaaguazu.com:19360/rbtv/rbtv.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "RBTV.py@SD"
+  },
+  {
     "name": "RCN HD2 (1080p)",
     "logo": "https://i.imgur.com/SrMPTfc.png",
     "url": "http://181.78.14.26:4000/play/a07m/index.m3u8",
@@ -14328,6 +14370,13 @@
     "url": "https://live-evg8.tv360.bitel.com.pe/bitel/tvempresaSRT/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "TeveEmpresa.pe@SD"
+  },
+  {
+    "name": "Tevesur (720p)",
+    "logo": "https://i.imgur.com/LcZ2Hhd.jpeg",
+    "url": "https://live-evg11.tv360.bitel.com.pe/bitel/tevesurSRT/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "Tevesur.pe@SD"
   },
   {
     "name": "The Monterey Channel (720p)",
