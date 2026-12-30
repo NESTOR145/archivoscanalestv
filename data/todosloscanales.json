@@ -6983,6 +6983,13 @@
     "tvg-id": "VoiceOverRadioTV.cr@SD"
   },
   {
+    "name": "Vos y TV (720p) [Not 24/7]",
+    "logo": "https://i.imgur.com/294FDCB.png",
+    "url": "https://cloud37.ecuatel.com/vostv/live/manifest.m3u8",
+    "group-title": "MUSICA",
+    "tvg-id": "VosyTV.ec@SD"
+  },
+  {
     "name": "WOX TV (1080p)",
     "logo": "https://image.roku.com/developer_channels/prod/7e6a7c4835ec344de629865f7a36feb4058001e7a3d9bc8dd0d1f3dc8e754cd7.png",
     "url": "https://www.woxtv.net/senal/woxtv.m3u8",
@@ -15236,6 +15243,13 @@
     "url": "https://unlimited1-us.dps.live/vtv/vtv.smil/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "VTVValledeAconcagua.cl@SD"
+  },
+  {
+    "name": "Waldivision Internacional",
+    "logo": "https://i.imgur.com/NB8pfpb.png",
+    "url": "https://media.streambrothers.com:19360/8308/8308.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "WaldivisionInternacional.hn@SD"
   },
   {
     "name": "WAPA-TV 4.1 (1080p) [Not 24/7]",
