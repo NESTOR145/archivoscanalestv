@@ -10,7 +10,7 @@
   {
     "name": "Telemicro (1080p)",
     "logo": "https://i.imgur.com/WhgySAk.png",
-    "url": "https://cdn4.wind.do/streams/telemicro/telemicro_1080.m3u8",
+    "url": "https://live2.telemicro.com.do/abr/live/ref-a-live-telemicrocast-1080p/playlist_dvr.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "telemicro.do@HD",
     "country": "DO",
@@ -60,22 +60,6 @@
     "url": "https://d1a97zgqlgov4d.cloudfront.net/2_3/index.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "antena21.do@SD",
-    "country": "DO"
-  },
-  {
-    "name": "Telesistema 11 (1080p) [Not 24/7]",
-    "logo": "https://i.imgur.com/ZzeZKCu.png",
-    "url": "https://cdn4.wind.do/streams/telesistema/telesistema_master.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "Telesistema11.do@SD",
-    "country": "DO"
-  },
-  {
-    "name": "Color Vision (720p) [Geo-blocked]",
-    "logo": "https://i.imgur.com/rkgWToA.jpg",
-    "url": "https://cdn4.wind.do/streams/colorvision/colorvision_master.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "ColorVision.do@SD",
     "country": "DO"
   },
   {
