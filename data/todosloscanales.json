@@ -844,7 +844,8 @@
     "logo": "https://i.postimg.cc/3wRxjgBk/HIGUEY-DIGITAL.jpg",
     "url": "https://host.streamingnation.live/p/3467/live/tvhigueylive.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "higueydigital.do@SD"
+    "tvg-id": "higueydigital.do@SD",
+    "country": "DO"
   },
   {
     "name": "Hilando Fino TV (1080p)",
@@ -2016,13 +2017,6 @@
     "tvg-id": "AdrenalinaPuraTV.us@SD"
   },
   {
-    "name": "AMC Break (540p)",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/d/d3/AMC_Break_Print.svg/revision/latest/scale-to-width-down/512",
-    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/blaze/index.m3u8",
-    "group-title": "PELICULAS Y SERIES",
-    "tvg-id": "AMCBreak.es@SD"
-  },
-  {
     "name": "AMC en Espanol (1080p)",
     "logo": "https://i.imgur.com/L1h6W5Q.png",
     "url": "https://amc-amcespanol-1-us.vizio.wurl.tv/playlist.m3u8",
@@ -2030,25 +2024,11 @@
     "tvg-id": "AMCenEspanol.us@SD"
   },
   {
-    "name": "AMC Europe Spain (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
-    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8",
-    "group-title": "PELICULAS Y SERIES",
-    "tvg-id": "AMCEurope.uk@Spain"
-  },
-  {
     "name": "AMC Latin America (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
     "url": "http://138.121.15.230:9002/AMC/index.m3u8",
     "group-title": "PELICULAS Y SERIES",
     "tvg-id": "AMCLatinAmerica.us@Panregional"
-  },
-  {
-    "name": "AMC Living",
-    "logo": "https://i.ibb.co/VRP6BnZ/AMC-Living.png",
-    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/decasa/index.m3u8",
-    "group-title": "PELICULAS Y SERIES",
-    "tvg-id": "AMCLiving.es@SD"
   },
   {
     "name": "AMC PLEX",
@@ -2111,13 +2091,6 @@
     "tvg-id": "AVIRewind.us@SD"
   },
   {
-    "name": "AXN (Spain) (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
-    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8",
-    "group-title": "PELICULAS Y SERIES",
-    "tvg-id": "AXN.es@SD"
-  },
-  {
     "name": "AXN Latin America (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
     "url": "http://138.121.15.230:9002/AXN/index.m3u8",
@@ -2172,13 +2145,6 @@
     "url": "https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8",
     "group-title": "PELICULAS Y SERIES",
     "tvg-id": "BomCine.es@SD"
-  },
-  {
-    "name": "Canal Hollywood (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/HWD_logo.svg/960px-HWD_logo.svg.png",
-    "url": "http://edge02.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8",
-    "group-title": "PELICULAS Y SERIES",
-    "tvg-id": "CanalHollywood.es@SD"
   },
   {
     "name": "CINDIE TV (1080p)",
@@ -3044,13 +3010,6 @@
     "tvg-id": "SensaCineTVxPluto.de@ES"
   },
   {
-    "name": "Somos",
-    "logo": "https://i.imgur.com/xAyOKCB.png",
-    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/somos/index.m3u8",
-    "group-title": "PELICULAS Y SERIES",
-    "tvg-id": "Somos.es@SD"
-  },
-  {
     "name": "Somos Cine (RTVE)",
     "logo": "https://graph.facebook.com/rtveplay/picture?width=200&height=200",
     "url": "https://ztnr.rtve.es/ztnr/6909845.m3u8",
@@ -3133,20 +3092,6 @@
     "url": "http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8",
     "group-title": "PELICULAS Y SERIES",
     "tvg-id": "StarzComedy.us@East"
-  },
-  {
-    "name": "Starz Edge (480p)",
-    "logo": "https://i.imgur.com/MvH3Cz2.png",
-    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/starz_edge/index.m3u8",
-    "group-title": "PELICULAS Y SERIES",
-    "tvg-id": "StarzEdge.us@East"
-  },
-  {
-    "name": "Starz Encore (1080p)",
-    "logo": "https://i.imgur.com/5ieoKO1.png",
-    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/starz_encore/index.m3u8",
-    "group-title": "PELICULAS Y SERIES",
-    "tvg-id": "StarzEncore.us@East"
   },
   {
     "name": "Starz Kids & Family (1080p)",
@@ -3289,13 +3234,6 @@
     "tvg-id": "urban"
   },
   {
-    "name": "VinTV",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Logo_de_VinTV.png/960px-Logo_de_VinTV.png",
-    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/enfamilia/index.m3u8",
-    "group-title": "PELICULAS Y SERIES",
-    "tvg-id": "VinTV.es@SD"
-  },
-  {
     "name": "Warner Channel (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png",
     "url": "https://cdnbarinas.tvzamora.com/warner/index.m3u8",
@@ -3349,13 +3287,6 @@
       "Referer": "https://xtrematv.com/?p=1456"
     },
     "tvg-id": "XtremaTerror.ar@SD"
-  },
-  {
-    "name": "XTRM (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/XTRM_Espa%C3%B1a.png/960px-XTRM_Espa%C3%B1a.png",
-    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/xtrm_hd/index.m3u8",
-    "group-title": "PELICULAS Y SERIES",
-    "tvg-id": "XTRM.es@SD"
   },
   {
     "name": "123TV (480p)",
@@ -3426,13 +3357,6 @@
     "url": "http://186.33.57.100:8000/play/a1i2/index.m3u8",
     "group-title": "ANIME-INFANTIL",
     "tvg-id": "BabyFirst.us@Spanish"
-  },
-  {
-    "name": "BabyTV Spain (1080p)",
-    "logo": "https://i.imgur.com/4BDJ5FT.png",
-    "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/baby_tv/index.m3u8",
-    "group-title": "ANIME-INFANTIL",
-    "tvg-id": "BabyTV.uk@Spain"
   },
   {
     "name": "BEST CLASICOS",
@@ -3862,13 +3786,6 @@
     "url": "https://jmp2.uk/plu-62bdb75c3afd1200079146a6.m3u8",
     "group-title": "ANIME-INFANTIL",
     "tvg-id": "nickpluto"
-  },
-  {
-    "name": "Nickelodeon (Spain) HD (720p)",
-    "logo": "https://i.imgur.com/E84jnP8.png",
-    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8",
-    "group-title": "ANIME-INFANTIL",
-    "tvg-id": "Nickelodeon.es@HD"
   },
   {
     "name": "Nickelodeon Clasico (720p)",
@@ -5106,13 +5023,6 @@
     "tvg-id": "ClaroSports.mx@SD"
   },
   {
-    "name": "DAZN F1 (1080p)",
-    "logo": "https://i.imgur.com/yFCr5XX.png",
-    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/dazn_f1_fhd/index.m3u8",
-    "group-title": "DEPORTES",
-    "tvg-id": "DAZNF1.uk@Spain"
-  },
-  {
     "name": "DSports Uruguay Premium (1080p)",
     "logo": "https://i.imgur.com/d2ZVpVo.png",
     "url": "http://186.33.57.100:8000/play/a2o3/index.m3u8",
@@ -5351,13 +5261,6 @@
     "url": "https://live-evg5.tv360.bitel.com.pe/bitel/mastertvSRT/playlist.m3u8",
     "group-title": "DEPORTES",
     "tvg-id": "MasterTV.pe@SD"
-  },
-  {
-    "name": "MLB Network (1080p)",
-    "logo": "https://i.imgur.com/sA5V39D.png",
-    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/mlb_network/index.m3u8",
-    "group-title": "DEPORTES",
-    "tvg-id": "MLBNetwork.us@SD"
   },
   {
     "name": "Monterrico TV",
@@ -6865,13 +6768,6 @@
     "url": "https://live-evg11.tv360.bitel.com.pe/bitel/turbomixSRT/playlist.m3u8",
     "group-title": "MUSICA",
     "tvg-id": "TurboMixRadioTV.pe@SD"
-  },
-  {
-    "name": "Tv Carigso (720p)",
-    "logo": "https://i.imgur.com/nhg1uM9.png",
-    "url": "https://183.giatvcdn.com/ssh101/ssh101/carigsotv2026/playlist.m3u8",
-    "group-title": "MUSICA",
-    "tvg-id": "TvCarigso.bo@SD"
   },
   {
     "name": "TVOMIX (1080p)",
@@ -8732,13 +8628,6 @@
     "tvg-id": "distritotv"
   },
   {
-    "name": "Divinity (720p)",
-    "logo": "https://i.imgur.com/o7fvEr6.png",
-    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/divinity/index.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "Divinity.es@SD"
-  },
-  {
     "name": "DMAX (Spain)",
     "logo": "https://i.imgur.com/En2sLlW.png",
     "url": "http://90.163.85.113:8093/stream/51/index.m3u8",
@@ -8868,13 +8757,6 @@
     "tvg-id": "Enelpuntodemira.us@Spain"
   },
   {
-    "name": "Energy (Spain) (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Energy.svg/960px-Energy.svg.png",
-    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/energy/index.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "Energy.es@SD"
-  },
-  {
     "name": "ENERGY TV FASHION",
     "logo": "https://i.postimg.cc/xTQLvzwN/ENERGY-TV-FASHION.jpg",
     "url": "https://59ec5453559f0.streamlock.net/energytvDJ/smil:VIVALIVETV/.m3u8",
@@ -8957,13 +8839,6 @@
     "url": "https://live.lancelot.tv/directo/fuerteventura.television/index.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "fuerteventura"
-  },
-  {
-    "name": "FX (Mexico) (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png",
-    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/fxm/index.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "FX.mx@SD"
   },
   {
     "name": "FX Latin America (1080p)",
@@ -9202,13 +9077,6 @@
     "url": "https://latamvdo.com:3626/hybrid/play.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "LaPotenteRadioTV.cr@SD"
-  },
-  {
-    "name": "La Sexta (1080p)",
-    "logo": "https://i.imgur.com/aKV5voq.png",
-    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/la_sexta_fhd/index.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "LaSexta.es@SD"
   },
   {
     "name": "La Tele (1080p)",
@@ -9463,13 +9331,6 @@
     "tvg-id": "NatureTime.ca@LATAM"
   },
   {
-    "name": "Neox (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Neox_2023_logo.svg/500px-Neox_2023_logo.svg.png",
-    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/neox_hd/index.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "Neox.es@SD"
-  },
-  {
     "name": "NET.TV",
     "logo": "https://i.postimg.cc/T13mgkL3/NET-TV.png",
     "url": "https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8",
@@ -9503,13 +9364,6 @@
     "url": "https://vs20.live.opencaster.com/nortena933fm_00010364/index.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "NortenaTv.ve@HD"
-  },
-  {
-    "name": "Nova (Spain) (1080p)",
-    "logo": "https://i.imgur.com/Vx1F4o5.png",
-    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/nova_hd/index.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "Nova.es@SD"
   },
   {
     "name": "NowMedia Television Spanish (1080p)",
@@ -11977,13 +11831,6 @@
     "tvg-id": "CTV.bo@SD"
   },
   {
-    "name": "Cuatro (576p)",
-    "logo": "https://i.imgur.com/NYLnABb.png",
-    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/cuatro_fhd/index.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "Cuatro.es@SD"
-  },
-  {
     "name": "Cubavision (720p) [Not 24/7]",
     "logo": "https://i.imgur.com/ki9ipMU.png",
     "url": "https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:9KJTMRBAm2BbnsYK.stream/playlist.m3u8",
@@ -12063,13 +11910,6 @@
     "url": "https://streaming.cloud.innovasur.es/mmj/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "DiezTVUbeda.es@SD"
-  },
-  {
-    "name": "DKISS (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/DKISS_2019_logo.svg/960px-DKISS_2019_logo.svg.png",
-    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/dkiss/index.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "DKISS.es@SD"
   },
   {
     "name": "Dmoda Channel (1080p)",
