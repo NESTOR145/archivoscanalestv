@@ -2353,6 +2353,13 @@
     "tvg-id": "DePeliculaUS.us@SD"
   },
   {
+    "name": "DHE (1080p)",
+    "logo": "https://i.imgur.com/nsttoEa.png",
+    "url": "http://45.130.161.15:8000/play/a02r/index.m3u8",
+    "group-title": "PELICULAS Y SERIES",
+    "tvg-id": "DHE.co@SD"
+  },
+  {
     "name": "El Comisario",
     "logo": "https://i.imgur.com/XYt8utn.png",
     "url": "https://jmp2.uk/plu-60c343007bcabe0007242aa6.m3u8",
@@ -3064,6 +3071,13 @@
     "url": "http://15.204.246.24:8080/STARCHANNELHD/index.m3u8",
     "group-title": "PELICULAS Y SERIES",
     "tvg-id": "StarChannelLatinAmerica.us@Panregional"
+  },
+  {
+    "name": "Star Channel Latin America Central America",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",
+    "url": "http://45.130.161.15:8000/play/a044/index.m3u8",
+    "group-title": "PELICULAS Y SERIES",
+    "tvg-id": "StarChannelLatinAmerica.us@CentralAmerica"
   },
   {
     "name": "Star Channel Latin America South",
@@ -5161,9 +5175,9 @@
   {
     "name": "FOX Central (1080p)",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-    "url": "http://181.78.106.127:5000/play/a009/index.m3u8",
+    "url": "http://45.130.161.15:8000/play/a039/index.m3u8",
     "group-title": "DEPORTES",
-    "tvg-id": "FOXCentral.mx@CostaRica"
+    "tvg-id": "FOXCentral.mx@Costa"
   },
   {
     "name": "FOX Central ElSalvador (1080p)",
@@ -5341,6 +5355,13 @@
     "url": "https://live-evg8.tv360.bitel.com.pe/bitel/studiotvhuanta/playlist.m3u8",
     "group-title": "DEPORTES",
     "tvg-id": "SqalaTV.pe@SD"
+  },
+  {
+    "name": "TD Mas 2",
+    "logo": "https://i.imgur.com/zIYrbeX.png",
+    "url": "http://45.130.161.15:8000/play/a00l/index.m3u8",
+    "group-title": "DEPORTES",
+    "tvg-id": "TDMas2.cr@SD"
   },
   {
     "name": "Teledeporte (720p) [Geo-blocked]",
@@ -7300,6 +7321,13 @@
     "tvg-id": "Enlace.cr@SD"
   },
   {
+    "name": "Enlace TBN",
+    "logo": "https://i.imgur.com/i8mgI5S.png",
+    "url": "http://45.130.161.15:8000/play/a02c/index.m3u8",
+    "group-title": "RELIGION Y CULTURA",
+    "tvg-id": "EnlaceTBN.us@SD"
+  },
+  {
     "name": "Escuchame Radio TV (720p) [Not 24/7]",
     "logo": "https://i.imgur.com/gt6UvG8.png",
     "url": "https://stmv1.transmissaodigital.com/pedro9800/pedro9800/playlist.m3u8",
@@ -8090,6 +8118,13 @@
     "tvg-id": "AdultSwim.us@East"
   },
   {
+    "name": "Adult Swim Latin America (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png",
+    "url": "http://45.130.161.15:8000/play/a01u/index.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "AdultSwimLatinAmerica.us@Panregional"
+  },
+  {
     "name": "Adult Swim West [Not 24/7;Geo-blocked]",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png",
     "url": "https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_1_5128000.m3u8",
@@ -8214,6 +8249,13 @@
     "url": "https://live.obslivestream.com/autenticatvmux/tracks-v1a1/mono.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "novastartv"
+  },
+  {
+    "name": "Az Clic (1080p)",
+    "logo": "https://i.imgur.com/ClqIQ4M.png",
+    "url": "http://45.130.161.15:8000/play/a02s/index.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "AzClic.mx@SD"
   },
   {
     "name": "AZTECA INTERNACIONAL",
@@ -10264,6 +10306,13 @@
     "tvg-id": "APunt.es@SD"
   },
   {
+    "name": "A+ Guate",
+    "logo": "https://i.imgur.com/BtGK7iZ.png",
+    "url": "http://45.130.161.15:8000/play/a012/index.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "APlusGuate.gt@SD"
+  },
+  {
     "name": "ABTelevision (720p)",
     "logo": "https://i.imgur.com/tqMDscD.png",
     "url": "https://live-evg8.tv360.bitel.com.pe/bitel/abctelevisionSRT/playlist.m3u8",
@@ -12076,6 +12125,13 @@
     "tvg-id": "ExpresaTV.mx@SD"
   },
   {
+    "name": "Extra TV 42 (1080p)",
+    "logo": "https://i.imgur.com/jjTodXj.png",
+    "url": "http://45.130.161.15:8000/play/a00r/index.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "ExtraTV42.cr@SD"
+  },
+  {
     "name": "F10 HD (1080p) [Geo-blocked]",
     "logo": "https://i.imgur.com/OEsT0KN.png",
     "url": "https://tv2.bitstreaming.net:3235/multi_live/play.m3u8",
@@ -13040,6 +13096,13 @@
     "url": "https://cdn.kift.live/live/quantumtvla/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "Quantum.sv@HD"
+  },
+  {
+    "name": "RA Television (720p)",
+    "logo": "https://i.imgur.com/dDg3jbh.jpeg",
+    "url": "https://183.giatvcdn.com/ssh101/ssh101/ratvbol/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "RATelevision.bo@SD"
   },
   {
     "name": "Radio America TV (720p)",
@@ -14127,6 +14190,13 @@
     "tvg-id": "TeleredTelevision.cr@SD"
   },
   {
+    "name": "Telesol (1080p)",
+    "logo": "https://i.imgur.com/79sTxtP.png",
+    "url": "https://cdn1.tvlin.net/open/telesol/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "Telesol.ar@SD"
+  },
+  {
     "name": "TeleSucre (1080p)",
     "logo": "https://i.imgur.com/ho52xUP.jpeg",
     "url": "https://edge.teveo.net/live/AeABJJCCSJdweS6WIv5LUdM6sCAS7nLlpTST7azpzMLb66Hsq5maaw3AS2YqCH5ZRo2HqwahpZVchLRAMrR0bXAglC7EMhLOz0EEvsa0j3-MUXbwKQ/playlist.m3u8",
@@ -14139,6 +14209,13 @@
     "url": "https://live-evg5.tv360.bitel.com.pe/bitel/telesystemSRT/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "TelesystemTV.pe@SD"
+  },
+  {
+    "name": "Teletica 7",
+    "logo": "https://i.imgur.com/ctnvE3c.png",
+    "url": "http://45.130.161.15:8000/play/a02g/index.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "Teletica7.cr@SD"
   },
   {
     "name": "Televen (1080p)",
@@ -14338,6 +14415,13 @@
     "url": "http://190.60.46.228:8888/play/a030/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "Trece.co@SD"
+  },
+  {
+    "name": "Trece Costa Rica Television (1080p)",
+    "logo": "https://i.imgur.com/bgkNkLj.png",
+    "url": "http://45.130.161.15:8000/play/a00q/index.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "TreceCostaRicaTelevision.cr@SD"
   },
   {
     "name": "Trivision 36 (720p)",
