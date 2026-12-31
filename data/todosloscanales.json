@@ -1,11 +1,25 @@
 [
   {
+    "name": "AME TV",
+    "logo": "https://i.postimg.cc/c6qG7njF/AME-TV.png",
+    "url": "https://ss2.tvrdomi.com:1936/ame47/ame47/playlist.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "ametv.do@SD"
+  },
+  {
     "name": "RTVD 4-R.D",
     "logo": "https://i.postimg.cc/5ts4YCj5/RTVD.jpg",
     "url": "https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "rtvd",
     "country": "DO"
+  },
+  {
+    "name": "TELEMICRO",
+    "logo": "https://i.postimg.cc/vZDJ07yF/Telemicro.png",
+    "url": "https://cdn4.wind.do/streams/telemicro/telemicro_1080.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "telemicro.do@HD"
   },
   {
     "name": "Digital 15 (1080p)",
@@ -48,6 +62,20 @@
     "group-title": "DOMINICANOS",
     "tvg-id": "antena21.do@SD",
     "country": "DO"
+  },
+  {
+    "name": "Telesistema 11 (1080p) [Not 24/7]",
+    "logo": "https://i.imgur.com/ZzeZKCu.png",
+    "url": "https://cdn4.wind.do/streams/telesistema/telesistema_master.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "Telesistema11.do@SD"
+  },
+  {
+    "name": "Color Vision (720p) [Geo-blocked]",
+    "logo": "https://i.imgur.com/rkgWToA.jpg",
+    "url": "https://cdn4.wind.do/streams/colorvision/colorvision_master.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "ColorVision.do@SD"
   },
   {
     "name": "CINEVISION 19",
@@ -1346,6 +1374,13 @@
     "group-title": "DOMINICANOS",
     "tvg-id": "santacruztv.do@SD",
     "country": "DO"
+  },
+  {
+    "name": "Senales TV",
+    "logo": "https://i.imgur.com/7Zr79F2.png",
+    "url": "https://live.dionelysterrero.com/senalestv/stream.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "SenalesTV.do@SD"
   },
   {
     "name": "SEÑAL DIGITAL TV",
@@ -4466,6 +4501,16 @@
     "tvg-id": "MultivisionFederal.ar@SD"
   },
   {
+    "name": "Nanduti (1080p)",
+    "logo": "https://i.imgur.com/AsuVsLa.png",
+    "url": "https://nanduti.b-cdn.net/Source.m3u8",
+    "group-title": "NOTICIAS",
+    "headers": {
+      "Referer": "https://nanduti.com.py/nanduti-tv"
+    },
+    "tvg-id": "Nanduti.py@SD"
+  },
+  {
     "name": "NCTV (1080p)",
     "logo": "https://i.imgur.com/oo5vDBv.png",
     "url": "https://pantera1-100gb-cl-movistar.dps.live/nctv/nctv.smil/playlist.m3u8",
@@ -6459,6 +6504,12 @@
     "group-title": "MUSICA"
   },
   {
+    "name": "Retro Plus TV Chile",
+    "logo": "https://graph.facebook.com/retroplustv/picture?width=200&height=200",
+    "url": "https://video06.logicahost.com.br/aretroplustv01/aretroplustv01/playlist.m3u8",
+    "group-title": "MUSICA"
+  },
+  {
     "name": "Retromusica Television (720p)",
     "logo": "https://cdn.m3u.cl/logo/1765_Retromusica_Television.png",
     "url": "https://vdochile.com:3864/stream/play.m3u8",
@@ -8278,6 +8329,13 @@
     "tvg-id": "canal21"
   },
   {
+    "name": "CANAL 24 ZACATECAS",
+    "logo": "https://i.postimg.cc/sgydKSZF/CANAL-24-ZACATECAS.png",
+    "url": "https://5ca9af4645e15.streamlock.net/zacatecas/videozacatecas/playlist.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "zacatecas"
+  },
+  {
     "name": "CANAL 25 AYACUCHO",
     "logo": "https://i.postimg.cc/7YW2s1T3/CANAL-25-AYACUCHO.jpg",
     "url": "https://live-evg10.tv360.bitel.com.pe/bitel/canal25ayacucho/playlist.m3u8",
@@ -9967,6 +10025,13 @@
     "tvg-id": "unitv"
   },
   {
+    "name": "Unifranz (720p)",
+    "logo": "https://unifranz.edu.bo/wp-content/themes/unifranz-web/public/images/logos/logo-light-min.442cee.svg",
+    "url": "https://edge.enhdtv.com/8192/index.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "Unifranz.bo@HD"
+  },
+  {
     "name": "UNITEL",
     "logo": "https://i.postimg.cc/DwPWcRGP/UNITEL-TV.jpg",
     "url": "http://190.181.61.93:8000/play/1909/index.m3u8",
@@ -10070,6 +10135,13 @@
     "url": "https://stream.wapptv.cl/video/index.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "Wapp.cl@SD"
+  },
+  {
+    "name": "WIMN-TV (1080p) [Not 24/7]",
+    "logo": "https://i.imgur.com/5ntmgEg.png",
+    "url": "https://video2.getstreamhosting.com:1936/8040/8040/playlist.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "WIMNTV.pr@SD"
   },
   {
     "name": "WTV NICARAGUA",
@@ -12349,6 +12421,13 @@
     "url": "http://186.33.57.100:8000/play/a25t/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "IVC.ve@Panregional"
+  },
+  {
+    "name": "José Mota (RTVE)",
+    "logo": "https://graph.facebook.com/rtveplay/picture?width=200&height=200",
+    "url": "https://ztnr.rtve.es/ztnr/16464384.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "RTVE_PopUp4.TV"
   },
   {
     "name": "Justicia TV (Mexico) (720p)",
@@ -15250,6 +15329,13 @@
     "url": "https://5ca9af4645e15.streamlock.net/chiapas/videochiapas/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "XHTTGTDT.mx@SD"
+  },
+  {
+    "name": "XHZHZ-TDT (720p)",
+    "logo": "https://i.imgur.com/RxhABeK.png",
+    "url": "https://5f2c1b0d880e5.streamlock.net/zacatecas/videozacatecas/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "XHZHZTDT.mx@SD"
   },
   {
     "name": "Yurimaguas TV (720p)",
