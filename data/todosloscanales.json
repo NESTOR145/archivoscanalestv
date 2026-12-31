@@ -5742,13 +5742,6 @@
     "tvg-id": "fmtv"
   },
   {
-    "name": "Galactica TV",
-    "logo": "https://i.imgur.com/byL1zCV.jpeg",
-    "url": "https://stream.neux.site/memfs/e3f59eec-6b93-45e1-a2ab-c82381c2a9ec.m3u8",
-    "group-title": "MUSICA",
-    "tvg-id": "GalacticaTV.pe@SD"
-  },
-  {
     "name": "GAMTV.cr (720p)",
     "logo": "https://i.ibb.co/xFCS7wM/GAMTVCR.png",
     "url": "https://v2.azulstream.com:8081/gamtv/gamtv/index.m3u8",
@@ -9281,13 +9274,6 @@
     "tvg-id": "MasTalk.ve@SD"
   },
   {
-    "name": "Maxima TV",
-    "logo": "https://i.imgur.com/HMZRVL5.jpeg",
-    "url": "https://maximatv.net/hls/stream.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "MaximaTV.ve@SD"
-  },
-  {
     "name": "Maxivision TV (720p)",
     "logo": "https://i.imgur.com/UC8WrEN.jpg",
     "url": "https://video03.logicahost.com.br/maxivisiontv/maxivisiontv/playlist.m3u8",
@@ -9608,13 +9594,6 @@
     "url": "https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "Primired.ar@HD"
-  },
-  {
-    "name": "Productiva TV (720p)",
-    "logo": "https://i.imgur.com/KXHK7UP.png",
-    "url": "https://copacoradios.desdeparaguay.net/productivatv/productivatv_baja/playlist.m3u8?admin=nacion",
-    "group-title": "VARIEDADES",
-    "tvg-id": "ProductivaTV.py@SD"
   },
   {
     "name": "PROMAR TV",
