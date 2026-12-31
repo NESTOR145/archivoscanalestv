@@ -4747,6 +4747,13 @@
     "tvg-id": "Telesur.ve@English"
   },
   {
+    "name": "TN (1080p)",
+    "logo": "https://i.imgur.com/vFwPhPS.png",
+    "url": "https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8",
+    "group-title": "NOTICIAS",
+    "tvg-id": "TN.ar@SD"
+  },
+  {
     "name": "TORREVISION",
     "logo": "https://i.postimg.cc/vT8h3Dsv/TORREVISION.png",
     "url": "https://cdnlivevlc.codev8.net/canaltorremolinoslive/smil:channel1.smil/playlist.m3u8",
@@ -4976,9 +4983,9 @@
   {
     "name": "UNIVISION",
     "logo": "https://i.postimg.cc/SQt8sfBc/UNIVISION-NY.jpg",
-    "url": "http://200.115.120.1:8000/play/ca106/index.m3u8",
+    "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/unieast/unieast.isml/hls/unieast.m3u8",
     "group-title": "NOVELAS",
-    "tvg-id": "univision"
+    "tvg-id": "Univision.us@East"
   },
   {
     "name": "VIVE KANAL D DRAMA",
@@ -10881,9 +10888,9 @@
   {
     "name": "Canal 13 (Chile) (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Canal_13_2025.svg/960px-Canal_13_2025.svg.png",
-    "url": "http://15.204.246.24:8080/Canal13HD/index.m3u8",
+    "url": "http://190.61.101.11:7050/play/a07f/index.m3u8",
     "group-title": "GENERAL",
-    "tvg-id": "Canal13.cl@SD"
+    "tvg-id": "Canal13.gt@SD"
   },
   {
     "name": "Canal 13 Chiquimula (720p)",
@@ -12189,9 +12196,9 @@
   {
     "name": "Galavision West (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Galavision_Logo_2024.svg/960px-Galavision_Logo_2024.svg.png",
-    "url": "http://200.115.120.1:8000/play/ca128/index.m3u8",
+    "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/galawest/galawest.isml/hls/galawest.m3u8",
     "group-title": "GENERAL",
-    "tvg-id": "Galavision.us@West"
+    "tvg-id": "Galavision.us@WestHD"
   },
   {
     "name": "Galicia TV America (480p)",
