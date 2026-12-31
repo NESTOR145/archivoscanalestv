@@ -4,7 +4,8 @@
     "logo": "https://i.postimg.cc/c6qG7njF/AME-TV.png",
     "url": "https://ss2.tvrdomi.com:1936/ame47/ame47/playlist.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "ametv.do@SD"
+    "tvg-id": "ametv.do@SD",
+    "country": "DO"
   },
   {
     "name": "RTVD 4-R.D",
@@ -19,7 +20,8 @@
     "logo": "https://i.postimg.cc/vZDJ07yF/Telemicro.png",
     "url": "https://cdn4.wind.do/streams/telemicro/telemicro_1080.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "telemicro.do@HD"
+    "tvg-id": "telemicro.do@HD",
+    "country": "DO"
   },
   {
     "name": "Digital 15 (1080p)",
@@ -68,14 +70,16 @@
     "logo": "https://i.imgur.com/ZzeZKCu.png",
     "url": "https://cdn4.wind.do/streams/telesistema/telesistema_master.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "Telesistema11.do@SD"
+    "tvg-id": "Telesistema11.do@SD",
+    "country": "DO"
   },
   {
     "name": "Color Vision (720p) [Geo-blocked]",
     "logo": "https://i.imgur.com/rkgWToA.jpg",
     "url": "https://cdn4.wind.do/streams/colorvision/colorvision_master.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "ColorVision.do@SD"
+    "tvg-id": "ColorVision.do@SD",
+    "country": "DO"
   },
   {
     "name": "CINEVISION 19",
@@ -1380,7 +1384,8 @@
     "logo": "https://i.imgur.com/7Zr79F2.png",
     "url": "https://live.dionelysterrero.com/senalestv/stream.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "SenalesTV.do@SD"
+    "tvg-id": "SenalesTV.do@SD",
+    "country": "DO"
   },
   {
     "name": "SEÑAL DIGITAL TV",
@@ -5662,13 +5667,6 @@
     "group-title": "MUSICA"
   },
   {
-    "name": "Dismar Radio TV (720p)",
-    "logo": "https://i.imgur.com/KOuxdMD.png",
-    "url": "https://rds3.desdeparaguay.net/dismartv/dismartv/playlist.m3u8",
-    "group-title": "MUSICA",
-    "tvg-id": "DismarRadioTV.py@SD"
-  },
-  {
     "name": "Ecua Stereo Radio TV (720p)",
     "logo": "https://i.imgur.com/tnFZY5O.png",
     "url": "https://video.misistemareseller.com:3027/live/ecuastereotvlive.m3u8",
@@ -8479,13 +8477,6 @@
     "tvg-id": "caras"
   },
   {
-    "name": "CARITAS TV",
-    "logo": "https://i.postimg.cc/2yJyTkvY/CARITAS-TV.png",
-    "url": "https://rds3.desdeparaguay.net/caritastv/caritastv/playlist.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "caritastv"
-  },
-  {
     "name": "CBS en espanol",
     "logo": "https://images.pluto.tv/channels/668c5cb4f01dbe0008dd4082/colorLogoPNG.png",
     "url": "https://jmp2.uk/plu-668c5cb4f01dbe0008dd4082.m3u8",
@@ -10433,13 +10424,6 @@
     "tvg-id": "AlternaTV.ar@SD"
   },
   {
-    "name": "AM Canal",
-    "logo": "https://i.imgur.com/wfi9NXL.png",
-    "url": "https://streaming.bitsur.cl:3534/live/vdo1102live.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "AMCanal.cl@SD"
-  },
-  {
     "name": "Amazonica TV (720p)",
     "logo": "https://i.imgur.com/22ebHAX.jpeg",
     "url": "https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8",
@@ -10739,13 +10723,6 @@
     "url": "https://2-fss-2.streamhoster.com/pl_138/amlst:201284-1347630/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "BoricuaTV.pr@SD"
-  },
-  {
-    "name": "Bruno Masi TV (720p)",
-    "logo": "https://i.ibb.co/QFmyjZN/unnamed-1.png",
-    "url": "https://rds3.desdeparaguay.net/brunomasitv/brunomasitv/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "BrunoMasiTV.py@SD"
   },
   {
     "name": "BUM Television (720p) [Not 24/7]",
@@ -12507,13 +12484,6 @@
     "tvg-id": "LaComarcaTV.cl@SD"
   },
   {
-    "name": "La Exitosa TV Riberalta (720p)",
-    "logo": "https://i.imgur.com/LnF0zWB.png",
-    "url": "https://ares.disfrutaenlared.com:1936/exitosa/exitosa/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "LaExitosaTVRiberalta.bo@SD"
-  },
-  {
     "name": "La Metro TV (1080p)",
     "logo": "https://i.imgur.com/0aoI5Zd.jpeg",
     "url": "https://jireh-8-hls-video-us-isp.dps.live/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/metropolitanatv/metropolitanatv.smil/playlist.m3u8",
@@ -13468,13 +13438,6 @@
     "url": "https://video.hostingcaaguazu.com:19360/regionaltv/regionaltv.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "RegionalTVYaguaron.py@SD"
-  },
-  {
-    "name": "Republica TV (720p)",
-    "logo": "https://i.ibb.co/qYRw4JP/Captura.png",
-    "url": "https://rds3.desdeparaguay.net/republicatv/republicatv/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "RepublicaTV.py@SD"
   },
   {
     "name": "REY TV Canal 39 (720p)",
@@ -14714,13 +14677,6 @@
     "url": "https://k20.usastreams.com:8081/tvsur/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "TVSurCanal14.cr@SD"
-  },
-  {
-    "name": "TV Sur Canal 9 (620p) [Not 24/7]",
-    "logo": "https://i.imgur.com/7HbISMV.png",
-    "url": "http://tv.ticosmedia.com:1935/TVSUR/TVSUR/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "TVSurCanal9.cr@SD"
   },
   {
     "name": "TV UCT (1080p)",
