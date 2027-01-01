@@ -1051,6 +1051,13 @@
     "country": "DO"
   },
   {
+    "name": "Marla Vision (576p)",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3738-294x165-FFFFFF.jpg",
+    "url": "https://soportedvb.click:3877/live/merlavisionlive.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "MarlaVision.do@SD"
+  },
+  {
     "name": "MEGA CINE TV",
     "logo": "https://i.postimg.cc/PfCwk3Gd/MEGA-CINE-TV.png",
     "url": "https://cnn.hostlagarto.com/megacinetv/playlist.m3u8",
@@ -1306,6 +1313,13 @@
     "group-title": "DOMINICANOS",
     "tvg-id": "rdn.do@SD",
     "country": "DO"
+  },
+  {
+    "name": "Red Social Codi TV (720p)",
+    "logo": "https://i.imgur.com/Yb4lhpG.png",
+    "url": "https://stream.procalive.com/red-social-codi/index.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "RedSocialCodiTV.do@SD"
   },
   {
     "name": "REPORTERO TV",
@@ -2446,6 +2460,13 @@
     "url": "https://amogonetworx-grjngo-2-eu.plex.wurl.tv/4300.m3u8",
     "group-title": "PELICULAS Y SERIES",
     "tvg-id": "pelisoeste"
+  },
+  {
+    "name": "HBO (United States) (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
+    "url": "http://tvsen7.aynascope.net/hbo/index.m3u8",
+    "group-title": "PELICULAS Y SERIES",
+    "tvg-id": "HBO.us@East"
   },
   {
     "name": "HBO 2 Latin America HD (1080p)",
@@ -5128,6 +5149,13 @@
     "tvg-id": "ESPN6LatinAmerica.us@SD"
   },
   {
+    "name": "ESPN 7 Latin America (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/ESPN_7_logo.svg/960px-ESPN_7_logo.svg.png",
+    "url": "http://190.60.32.178:8178/play/a0hs/index.m3u8",
+    "group-title": "DEPORTES",
+    "tvg-id": "ESPN7LatinAmerica.us@SD"
+  },
+  {
     "name": "ESPN Deportes (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/ESPN_Deportes.svg/960px-ESPN_Deportes.svg.png",
     "url": "http://168.228.194.242:48002/play/a0of/index.m3u8",
@@ -5672,6 +5700,13 @@
     "logo": "https://pbs.twimg.com/profile_images/1268129322730127364/OJlQBZpS_200x200.jpg",
     "url": "https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8",
     "group-title": "MUSICA"
+  },
+  {
+    "name": "Dismar Radio TV (720p)",
+    "logo": "https://i.imgur.com/KOuxdMD.png",
+    "url": "https://rds3.desdeparaguay.net/dismartv/dismartv/playlist.m3u8",
+    "group-title": "MUSICA",
+    "tvg-id": "DismarRadioTV.py@SD"
   },
   {
     "name": "Ecua Stereo Radio TV (720p)",
@@ -9596,6 +9631,13 @@
     "tvg-id": "Primired.ar@HD"
   },
   {
+    "name": "Productiva TV (720p)",
+    "logo": "https://i.imgur.com/KXHK7UP.png",
+    "url": "https://copacoradios.desdeparaguay.net/productivatv/productivatv_baja/playlist.m3u8?admin=nacion",
+    "group-title": "VARIEDADES",
+    "tvg-id": "ProductivaTV.py@SD"
+  },
+  {
     "name": "PROMAR TV",
     "logo": "https://i.postimg.cc/K8WCkVWJ/PROMAR-TV.jpg",
     "url": "https://vcp.myplaytv.com/promar/promar/chunklist_w1618523790.m3u8",
@@ -13424,6 +13466,13 @@
     "url": "https://video.hostingcaaguazu.com:19360/regionaltv/regionaltv.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "RegionalTVYaguaron.py@SD"
+  },
+  {
+    "name": "Republica TV (720p)",
+    "logo": "https://i.ibb.co/qYRw4JP/Captura.png",
+    "url": "https://rds3.desdeparaguay.net/republicatv/republicatv/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "RepublicaTV.py@SD"
   },
   {
     "name": "REY TV Canal 39 (720p)",
