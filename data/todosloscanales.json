@@ -71,6 +71,20 @@
     "country": "DO"
   },
   {
+    "name": "Telesistema 11 (1080p) [Not 24/7]",
+    "logo": "https://i.imgur.com/ZzeZKCu.png",
+    "url": "https://cdn4.wind.do/streams/telesistema/telesistema_master.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "Telesistema11.do@SD"
+  },
+  {
+    "name": "Color Vision (720p) [Geo-blocked]",
+    "logo": "https://i.imgur.com/rkgWToA.jpg",
+    "url": "https://cdn4.wind.do/streams/colorvision/colorvision_master.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "ColorVision.do@SD"
+  },
+  {
     "name": "CINEVISION 19",
     "logo": "https://i.postimg.cc/nLrz1kyS/CINEVISION-CANAL-19.jpg",
     "url": "https://5790d294af2dc.streamlock.net/tvhdlive/tvhdlive/playlist.m3u8",
@@ -3918,7 +3932,7 @@
   {
     "name": "Plim Plim (1080p)",
     "logo": "https://i.imgur.com/MYc8srh.png",
-    "url": "http://45.70.168.162:1503/play/a02a/index.m3u8",
+    "url": "http://38.250.174.39:8199/play/a03l/index.m3u8",
     "group-title": "ANIME-INFANTIL",
     "tvg-id": "PlimPlim.ar@SD"
   },
