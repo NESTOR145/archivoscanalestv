@@ -1055,7 +1055,8 @@
     "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3738-294x165-FFFFFF.jpg",
     "url": "https://soportedvb.click:3877/live/merlavisionlive.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "MarlaVision.do@SD"
+    "tvg-id": "MarlaVision.do@SD",
+    "country": "DO"
   },
   {
     "name": "MEGA CINE TV",
@@ -1319,7 +1320,8 @@
     "logo": "https://i.imgur.com/Yb4lhpG.png",
     "url": "https://stream.procalive.com/red-social-codi/index.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "RedSocialCodiTV.do@SD"
+    "tvg-id": "RedSocialCodiTV.do@SD",
+    "country": "DO"
   },
   {
     "name": "REPORTERO TV",
@@ -11979,13 +11981,6 @@
     "url": "https://unlimited2-cl-isp.dps.live/decimatv/decimatv.smil/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "DecimaTV.cl@SD"
-  },
-  {
-    "name": "Despierta TV (1080p) [Not 24/7]",
-    "logo": "https://i.imgur.com/hywjKNo.jpg",
-    "url": "https://video2.lhdserver.es/despiertatv/live.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "DespiertaTV.mx@SD"
   },
   {
     "name": "Diez TV Las Villas (1080p)",
