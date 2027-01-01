@@ -1252,6 +1252,20 @@
     "country": "DO"
   },
   {
+    "name": "PUNTO TV CANAL 40",
+    "logo": "https://i.postimg.cc/j5Jk2RK1/PUNTO-TV.png",
+    "url": "https://ss2.tvrdomi.com:1936/puntotvdigital/puntotvdigital/chunklist.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "puntotvcanal40.do@SD"
+  },
+  {
+    "name": "Punto TV Digital 40 (360p) [Geo-blocked]",
+    "logo": "https://puntotvdigital.net/wp-content/uploads/2024/02/logo.png",
+    "url": "https://ss2.tvrdomi.com:1936/puntotvdigital/puntotvdigital/playlist.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "PuntoTVDigital40.do@SD"
+  },
+  {
     "name": "QUISQUEYA TV CANAL 17",
     "logo": "https://i.postimg.cc/VNQ2PDF0/QUISQUEYA-TV.png",
     "url": "https://cdn.protvradiostream.com/rtvd17/ngrp:rtvd17_all/playlist.m3u8",
@@ -2948,6 +2962,13 @@
     "url": "https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8",
     "group-title": "PELICULAS Y SERIES",
     "tvg-id": "PopcornCentral.mx@SD"
+  },
+  {
+    "name": "RTVE Somos Cine (1080p) [Geo-blocked]",
+    "logo": "https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaysomoscine_nac.png",
+    "url": "https://amg02282-rtve-amg02282c5-samsung-es-5842.playouts.now.amagi.tv/playlist/amg02282-rtve-playsomoscine-samsunges/playlist.m3u8",
+    "group-title": "PELICULAS Y SERIES",
+    "tvg-id": "RTVESomosCine.es@SD"
   },
   {
     "name": "RUNTIME ACCION",
@@ -4922,6 +4943,13 @@
     "url": "https://cdnlive.klicgo.net/rcnnovelas/live/playlist.m3u8",
     "group-title": "NOVELAS",
     "tvg-id": "RCNNovelas.co@SD"
+  },
+  {
+    "name": "RTVE La Promesa (1080p) [Geo-blocked]",
+    "logo": "https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaypromesa_nac.png",
+    "url": "https://amg02282-rtve-amg02282c6-samsung-es-5843.playouts.now.amagi.tv/playlist/amg02282-rtve-playepoca-samsunges/playlist.m3u8",
+    "group-title": "NOVELAS",
+    "tvg-id": "RTVELaPromesa.es@SD"
   },
   {
     "name": "Sin tetas no hay paraiso",
@@ -9728,6 +9756,27 @@
     "tvg-id": "rtvida"
   },
   {
+    "name": "RTVE Cocina (1080p) [Geo-blocked]",
+    "logo": "https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaycocina_nac.png",
+    "url": "https://amg02282-rtve-amg02282c3-samsung-es-5840.playouts.now.amagi.tv/playlist/amg02282-rtve-playcrimen-samsunges/playlist.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "RTVECocina.es@SD"
+  },
+  {
+    "name": "RTVE La Moderna (1080p) [Geo-blocked]",
+    "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES33000036Q_20260901T054134SQUARE.png",
+    "url": "https://amg02282-rtve-amg02282c2-samsung-es-5839.playouts.now.amagi.tv/playlist/amg02282-rtve-playdocs-samsunges/playlist.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "RTVELaModerna.es@SD"
+  },
+  {
+    "name": "RTVE Saber y Ganar (1080p) [Geo-blocked]",
+    "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3300004P0_20250819T033238SQUARE.png",
+    "url": "https://amg02282-rtve-amg02282c4-samsung-es-5841.playouts.now.amagi.tv/playlist/amg02282-rtve-playsaberyganar-samsunges/playlist.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "RTVESaberyGanar.es@SD"
+  },
+  {
     "name": "SARAPIQUI TV",
     "logo": "https://i.postimg.cc/wj61j89b/SARAPIQUI-TV.jpg",
     "url": "http://tiquiciatv.com:1935/stv/web/playlist.m3u8",
@@ -14389,7 +14438,7 @@
   {
     "name": "TNT (United States) (720p) [Geo-blocked]",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
-    "url": "http://212.5.144.156/tnt/index.m3u8",
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_3_1464000.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "TNT.us@East"
   },
