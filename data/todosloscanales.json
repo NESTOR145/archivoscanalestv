@@ -2447,6 +2447,13 @@
     "tvg-id": "FMHMovies.us@SD"
   },
   {
+    "name": "GARAVITO TV",
+    "logo": "https://i.postimg.cc/3xhCFB6f/GARAVITO-TV.png",
+    "url": "https://59ef525c24caa.streamlock.net/garabitoTV/garabitotv/playlist.m3u8",
+    "group-title": "PELICULAS Y SERIES",
+    "tvg-id": "garavitotv"
+  },
+  {
     "name": "Golden Plus (1080p)",
     "logo": "https://i.imgur.com/OOEkyM2.png",
     "url": "http://45.5.118.152:8000/play/a03p/index.m3u8",
@@ -12052,9 +12059,9 @@
   {
     "name": "DTV (Peru) (720p)",
     "logo": "https://i.imgur.com/OSvegAq.png",
-    "url": "https://live-evg7.tv360.bitel.com.pe/bitel/sabormixtvSRT/playlist.m3u8",
+    "url": "https://streaming.onnethn.com/DTV/index.m3u8",
     "group-title": "GENERAL",
-    "tvg-id": "DTV.pe@SD"
+    "tvg-id": "DTV.hn@SD"
   },
   {
     "name": "Eclipse TV (720p)",
